@@ -1,0 +1,62 @@
+{
+  "entreprise": {
+    "nom": "SIPPEC",
+    "nomComplet": "Société Industrielle de Produits Plastiques et Chimiques",
+    "slogan": "Le partenaire que les professionnels préfèrent",
+    "description": "Depuis plus de 15 ans, nous cultivons l'ambition d'être votre partenaire de choix dans tous vos projets dans le secteur de la construction depuis la fondation à la finition.",
+    "localisation": "Abidjan, Côte d'Ivoire",
+    "telephone": "+225 27 21 75 47 00",
+    "email": "contact@sippec.com",
+    "siteOfficiel": "https://www.sippec.com",
+    "facebook": "https://www.facebook.com/sippec",
+    "youtube": "https://www.youtube.com/channel/UCwqDaLe-LliuhIkGnF2OSRQ"
+  },
+  "chiffres": {
+    "annees": "15+",
+    "produits": "200+",
+    "clients": "5000+",
+    "pays": "10+"
+  },
+  "valeurs": [
+    {
+      "titre": "Qualité",
+      "description": "La qualité est pour nous un engagement de tous les instants.",
+      "icon": "⭐"
+    },
+    {
+      "titre": "Innovation",
+      "description": "Nous concevons des solutions innovantes pour la protection et l'embellissement.",
+      "icon": "💡"
+    },
+    {
+      "titre": "Proximité",
+      "description": "Ancrés en Côte d'Ivoire, nous connaissons les besoins locaux.",
+      "icon": "🤝"
+    },
+    {
+      "titre": "Expertise",
+      "description": "Plus de 15 ans d'expertise dans le bâtiment et l'industrie.",
+      "icon": "🏆"
+    }
+  ],
+  "services": [
+    {
+      "nom": "Sippec Académie",
+      "slug": "academie",
+      "description": "Formation professionnelle pour les artisans et les professionnels du bâtiment.",
+      "icon": "🎓"
+    },
+    {
+      "nom": "Garanties SIPPEC",
+      "slug": "garanties",
+      "description": "Nos produits sont garantis pour vous offrir la meilleure expérience.",
+      "icon": "🛡️"
+    },
+    {
+      "nom": "Service Commercial",
+      "slug": "commercial",
+      "description": "Notre équipe commerciale vous accompagne dans tous vos projets.",
+      "icon": "📞"
+    }
+  ]
+}

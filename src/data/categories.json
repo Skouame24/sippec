@@ -1,0 +1,11 @@
+[
+  { "id": "peinture", "nom": "Peinture", "slug": "peinture", "description": "Solutions peinture pour intérieur et extérieur", "icon": "🎨", "couleur": "#2563EB" },
+  { "id": "plasturgie", "nom": "Plasturgie", "slug": "plasturgie", "description": "Tubes PVC/PE et solutions de stockage d'eau", "icon": "🔧", "couleur": "#EA580C" },
+  { "id": "revetement-interieur", "nom": "Revêtement Intérieur", "slug": "revetement-interieur", "parent": "peinture" },
+  { "id": "revetement-exterieur", "nom": "Revêtement Extérieur", "slug": "revetement-exterieur", "parent": "peinture" },
+  { "id": "anticorrosion", "nom": "Anticorrosion", "slug": "anticorrosion", "parent": "peinture" },
+  { "id": "traitement-surface", "nom": "Traitement de Surface", "slug": "traitement-surface", "parent": "peinture" },
+  { "id": "chimie", "nom": "Chimie", "slug": "chimie", "parent": "peinture" },
+  { "id": "gestion-eau", "nom": "Gestion de l'Eau", "slug": "gestion-eau", "parent": "plasturgie" },
+  { "id": "stockage-eau", "nom": "Stockage d'Eau", "slug": "stockage-eau", "parent": "plasturgie" }
+]

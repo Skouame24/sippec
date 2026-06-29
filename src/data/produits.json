@@ -1,0 +1,202 @@
+[
+  {
+    "id": "royal",
+    "slug": "royal",
+    "nom": "Royal",
+    "categorie": "peinture",
+    "sous-categorie": "revetement-interieur",
+    "type": "Peinture Vinylique",
+    "description": "Peinture vinylique de haute qualité pour intérieurs. Offre une finition mate élégante et une excellente couverture. Résistante à la lessive, idéale pour les murs et plafonds.",
+    "applications": ["Murs intérieurs", "Plafonds", "Bureaux", "Hôtels"],
+    "couleurs": ["Blanc", "Crème", "Beige", "Bleu ciel", "Rose", "Vert clair"],
+    "conditionnements": ["1L", "4L", "10L", "20L"],
+    "image": "https://www.sippec.com/images/slides/peintures/slide-royal.jpg",
+    "badge": "Best-seller",
+    "caracteristiques": {
+      "finition": "Mate",
+      "sechage": "2h",
+      "rendement": "8-10 m²/L",
+      "diluant": "Eau"
+    }
+  },
+  {
+    "id": "gouassou",
+    "slug": "gouassou",
+    "nom": "Gouassou",
+    "categorie": "peinture",
+    "sous-categorie": "revetement-interieur",
+    "type": "Peinture Vinylique",
+    "description": "Peinture vinylique économique et performante. La référence qualité-prix pour les professionnels du bâtiment en Côte d'Ivoire.",
+    "applications": ["Murs intérieurs", "Plafonds", "Logements"],
+    "couleurs": ["Blanc", "Crème", "Beige"],
+    "conditionnements": ["4L", "10L", "20L"],
+    "image": "https://www.sippec.com/images/slides/peintures/slide-gouassou.jpg",
+    "badge": "Économique",
+    "caracteristiques": {
+      "finition": "Mate",
+      "sechage": "2h",
+      "rendement": "8-10 m²/L",
+      "diluant": "Eau"
+    }
+  },
+  {
+    "id": "champion",
+    "slug": "champion",
+    "nom": "Champion",
+    "categorie": "peinture",
+    "sous-categorie": "revetement-interieur",
+    "type": "Peinture Glycérophtalique",
+    "description": "Peinture glycérophtalique haute durabilité. Offre une finition brillante et satinée, résistante aux chocs et aux frottements. Idéale pour les boiseries et menuiseries.",
+    "applications": ["Boiseries", "Menuiseries", "Portes", "Fenêtres", "Grilles métalliques"],
+    "couleurs": ["Blanc", "Noir", "Rouge", "Bleu marine", "Vert bouteille", "Jaune"],
+    "conditionnements": ["1L", "4L", "10L"],
+    "image": "https://www.sippec.com/images/slides/peintures/slide-champion.jpg",
+    "badge": "Professionnel",
+    "caracteristiques": {
+      "finition": "Brillante / Satinée",
+      "sechage": "6-8h",
+      "rendement": "10-12 m²/L",
+      "diluant": "White-spirit"
+    }
+  },
+  {
+    "id": "p77",
+    "slug": "p77",
+    "nom": "P77",
+    "categorie": "peinture",
+    "sous-categorie": "anticorrosion",
+    "type": "Antirouille",
+    "description": "Peinture antirouille formulée pour protéger les surfaces métalliques contre la corrosion. Convient aux structures métalliques, toitures et équipements industriels.",
+    "applications": ["Toitures métalliques", "Structures métalliques", "Équipements industriels", "Grilles"],
+    "couleurs": ["Rouge oxyde", "Gris", "Noir"],
+    "conditionnements": ["1L", "4L", "10L"],
+    "image": "https://www.sippec.com/images/slides/peintures/slide-p77.jpg",
+    "badge": "Anti-corrosion",
+    "caracteristiques": {
+      "finition": "Mate",
+      "sechage": "4-6h",
+      "rendement": "8-10 m²/L",
+      "diluant": "White-spirit"
+    }
+  },
+  {
+    "id": "colorant-universel",
+    "slug": "colorant-universel",
+    "nom": "Colorant Universel",
+    "categorie": "peinture",
+    "sous-categorie": "chimie",
+    "type": "Colorant",
+    "description": "Colorants universels SIPPEC pour personnaliser toutes vos peintures. Compatible avec les peintures vinyliques et glycérophtaliques. Palette de teintes riches et variées.",
+    "applications": ["Teintage de peintures", "Personnalisation de couleurs"],
+    "couleurs": ["Rouge", "Bleu", "Vert", "Jaune", "Orange", "Violet", "Marron", "Ocre"],
+    "conditionnements": ["0.5L", "1L"],
+    "image": "https://www.sippec.com/images/slides/peintures/slide-colorant-universelle.jpg",
+    "badge": "Nouveau",
+    "caracteristiques": {
+      "finition": "Variable",
+      "sechage": "Selon la peinture de base",
+      "rendement": "Variable",
+      "diluant": "Selon la peinture de base"
+    }
+  },
+  {
+    "id": "graffiato",
+    "slug": "graffiato",
+    "nom": "Graffiato",
+    "categorie": "peinture",
+    "sous-categorie": "revetement-exterieur",
+    "type": "Enduit Décoratif",
+    "description": "Enduit décoratif taloché pour façades extérieures. Crée des effets de texture originaux et durables. Résistant aux intempéries et aux rayons UV.",
+    "applications": ["Façades extérieures", "Murs de clôture", "Villas", "Bâtiments commerciaux"],
+    "couleurs": ["Blanc cassé", "Sable", "Terracotta", "Gris clair"],
+    "conditionnements": ["10kg", "25kg"],
+    "image": "https://www.sippec.com/images/pages/catalogue/cover-graffiato.jpg",
+    "badge": "Décoratif",
+    "caracteristiques": {
+      "finition": "Texturée",
+      "sechage": "24-48h",
+      "rendement": "2-3 kg/m²",
+      "diluant": "Eau"
+    }
+  },
+  {
+    "id": "tubes-pvc",
+    "slug": "tubes-pvc",
+    "nom": "Tubes PVC",
+    "categorie": "plasturgie",
+    "sous-categorie": "gestion-eau",
+    "type": "Canalisations",
+    "description": "Tubes PVC rigides pour l'adduction d'eau potable, l'assainissement et l'irrigation. Fabriqués selon les normes internationales, ils garantissent durabilité et étanchéité.",
+    "applications": ["Adduction d'eau potable", "Assainissement", "Irrigation", "Forage"],
+    "couleurs": ["Gris", "Orange (assainissement)"],
+    "conditionnements": ["Ø25mm", "Ø32mm", "Ø40mm", "Ø50mm", "Ø63mm", "Ø75mm", "Ø90mm", "Ø110mm", "Ø160mm"],
+    "image": "https://www.sippec.com/images/pages/catalogue/sippec-catalogue-plasturgie_page-0001.jpg",
+    "badge": "Eau potable",
+    "caracteristiques": {
+      "matiere": "PVC rigide",
+      "pression": "6 à 16 bars",
+      "longueur": "1m, 3m, 6m",
+      "norme": "ISO 4422 / NF EN 1452"
+    }
+  },
+  {
+    "id": "cuves-stockage",
+    "slug": "cuves-stockage",
+    "nom": "Cuves de Stockage",
+    "categorie": "plasturgie",
+    "sous-categorie": "stockage-eau",
+    "type": "Réservoirs",
+    "description": "Cuves rotomoulées en polyéthylène pour le stockage d'eau. Résistantes aux UV, aux chocs et aux variations de température. Idéales pour les ménages et les industries.",
+    "applications": ["Stockage eau domestique", "Stockage eau industrielle", "Agriculture", "Construction"],
+    "couleurs": ["Bleu", "Noir", "Vert"],
+    "conditionnements": ["200L", "300L", "500L", "750L", "1000L", "2000L", "5000L"],
+    "image": "https://www.sippec.com/images/pages/catalogue/cover-roto.jpg",
+    "badge": "Stockage",
+    "caracteristiques": {
+      "matiere": "Polyéthylène haute densité",
+      "resistance": "UV, chocs, corrosion",
+      "garantie": "2 ans",
+      "norme": "NSF / ANSI 61"
+    }
+  },
+  {
+    "id": "tubes-pe",
+    "slug": "tubes-pe",
+    "nom": "Tubes PE",
+    "categorie": "plasturgie",
+    "sous-categorie": "gestion-eau",
+    "type": "Canalisations flexibles",
+    "description": "Tubes en polyéthylène flexible pour l'eau potable et l'irrigation. Légers, faciles à installer, résistants à la corrosion et aux produits chimiques.",
+    "applications": ["Eau potable", "Irrigation agricole", "Forage", "Branchements"],
+    "couleurs": ["Noir bandes bleues"],
+    "conditionnements": ["Ø20mm", "Ø25mm", "Ø32mm", "Ø40mm", "Ø50mm", "Ø63mm"],
+    "image": "https://www.sippec.com/images/pages/catalogue/sippec-catalogue-eau.pdf",
+    "badge": "Flexible",
+    "caracteristiques": {
+      "matiere": "Polyéthylène PE 80/PE 100",
+      "pression": "10 à 16 bars",
+      "longueur": "Rouleaux 50m, 100m",
+      "norme": "ISO 4427 / NF EN 12201"
+    }
+  },
+  {
+    "id": "enduit-de-surface",
+    "slug": "enduit-de-surface",
+    "nom": "Enduit de Surface",
+    "categorie": "peinture",
+    "sous-categorie": "traitement-surface",
+    "type": "Enduit",
+    "description": "Enduit de lissage pour préparer les surfaces avant peinture. Comble les irrégularités, fissures et trous. Donne un support parfaitement lisse pour une finition impeccable.",
+    "applications": ["Préparation murs", "Lissage plafonds", "Réparation fissures", "Support avant peinture"],
+    "couleurs": ["Blanc"],
+    "conditionnements": ["5kg", "10kg", "25kg"],
+    "image": "https://www.sippec.com/images/pages/accueil/sippec-about-peinture.jpg",
+    "badge": "Préparation",
+    "caracteristiques": {
+      "finition": "Lisse",
+      "sechage": "4-6h",
+      "rendement": "1-1.5 kg/m²",
+      "diluant": "Eau"
+    }
+  }
+]

@@ -2,40 +2,93 @@
   "entreprise": {
     "nom": "SIPPEC",
     "nomComplet": "Société Industrielle de Produits Plastiques et Chimiques",
+    "formeJuridique": "Société Anonyme",
+    "rcs": "CI-ABJ-2016-B-11116",
     "slogan": "Le partenaire que les professionnels préfèrent",
-    "description": "Depuis plus de 15 ans, nous cultivons l'ambition d'être votre partenaire de choix dans tous vos projets dans le secteur de la construction depuis la fondation à la finition.",
-    "localisation": "Abidjan, Côte d'Ivoire",
-    "telephone": "+225 27 21 75 47 00",
-    "email": "contact@sippec.com",
-    "siteOfficiel": "https://www.sippec.com",
+    "description": "SIPPEC, Société Anonyme immatriculée au RCS d'Abidjan, s'est fondée sur un savoir-faire de plus de 14 ans. Elle opère dans le secteur des matériaux de construction en PVC et dans le secteur des peintures et autres produits chimiques connexes.",
+    "descriptionLongue": "SIPPEC n'a eu de cesse de se moderniser et de perfectionner son outil de production, dans le but de répondre au mieux aux attentes de ses clients. La satisfaction de nos clients est notre préoccupation majeure et c'est dans cette optique que nous avons suivi la démarche de certification de notre système de management de la qualité.",
+    "localisation": "Route de NDOTRE - YOPOUGON, Abidjan, Côte d'Ivoire",
+    "ville": "Abidjan YOPOUGON",
+    "adresse": "Route de NDOTRE - YOPOUGON, Abidjan YOPOUGON, Abidjan 26, CI",
+    "telephone": "+225 27 23 53 64 64",
+    "email": "contact@sippec.ci",
+    "siteOfficiel": "http://www.sippec.ci",
     "facebook": "https://www.facebook.com/sippec",
-    "youtube": "https://www.youtube.com/channel/UCwqDaLe-LliuhIkGnF2OSRQ"
+    "youtube": "https://www.youtube.com/channel/UCwqDaLe-LliuhIkGnF2OSRQ",
+    "linkedin": "https://www.linkedin.com/company/sippec",
+    "effectif": "201-500 employés",
+    "secteur": "Commerce de gros de matériaux de construction"
   },
+  "certifications": [
+    {
+      "nom": "ISO 9001:2015",
+      "description": "Certification du système de management de la qualité",
+      "icon": "🏅"
+    },
+    {
+      "nom": "NI 8501:2017",
+      "description": "Norme Ivoirienne — Qualité des produits",
+      "icon": "🎖️"
+    }
+  ],
+  "marques": [
+    {
+      "nom": "COGELEC©",
+      "secteur": "Plasturgie",
+      "description": "Marque pionnière pour les tubes et accessoires en PVC, PE, PPR et PP. Référence locale et régionale pour l'adduction en eau potable, l'irrigation, l'assainissement, le forage, les télécommunications et l'électricité.",
+      "couleur": "orange",
+      "applications": ["Adduction eau potable", "Irrigation", "Assainissement", "Forage", "Télécommunications", "Électricité"]
+    },
+    {
+      "nom": "ROYAL©",
+      "secteur": "Peinture",
+      "description": "Peintures Vinylique et Glycéro, Intérieur et Extérieur. La référence qualité pour les professionnels du bâtiment.",
+      "couleur": "blue",
+      "applications": ["Peinture intérieure", "Peinture extérieure", "Revêtement façade", "Finition haute gamme"]
+    },
+    {
+      "nom": "CHAMPION©",
+      "secteur": "Peinture",
+      "description": "Peintures Vinylique et Glycéro, Intérieur et Extérieur. Le choix des professionnels pour des chantiers exigeants.",
+      "couleur": "blue",
+      "applications": ["Peinture bâtiment", "Revêtement professionnel", "Boiseries", "Métaux"]
+    }
+  ],
+  "specialisations": [
+    "Industrie",
+    "Matériaux de construction",
+    "PVC",
+    "Peinture",
+    "Produits chimiques",
+    "Rénovation",
+    "Construction",
+    "Bâtiment et BTP"
+  ],
   "chiffres": {
-    "annees": "15+",
-    "produits": "200+",
-    "clients": "5000+",
-    "pays": "10+"
+    "annees": "14+",
+    "employes": "201-500",
+    "certifications": "2",
+    "marques": "3"
   },
   "valeurs": [
     {
-      "titre": "Qualité",
-      "description": "La qualité est pour nous un engagement de tous les instants.",
+      "titre": "Qualité certifiée",
+      "description": "Certifiés ISO 9001:2015 et NI 8501:2017, la qualité est notre engagement de tous les instants.",
       "icon": "⭐"
     },
     {
-      "titre": "Innovation",
-      "description": "Nous concevons des solutions innovantes pour la protection et l'embellissement.",
+      "titre": "Innovation continue",
+      "description": "Nous modernisons sans cesse notre outil de production pour répondre aux attentes de nos clients.",
       "icon": "💡"
     },
     {
-      "titre": "Proximité",
-      "description": "Ancrés en Côte d'Ivoire, nous connaissons les besoins locaux.",
+      "titre": "Ancrage local",
+      "description": "Basés à Yopougon, Abidjan, nous connaissons parfaitement les besoins du marché ivoirien.",
       "icon": "🤝"
     },
     {
-      "titre": "Expertise",
-      "description": "Plus de 15 ans d'expertise dans le bâtiment et l'industrie.",
+      "titre": "Expertise sectorielle",
+      "description": "Plus de 14 ans d'expertise dans le PVC, la peinture et les produits chimiques connexes.",
       "icon": "🏆"
     }
   ],
@@ -49,7 +102,7 @@
     {
       "nom": "Garanties SIPPEC",
       "slug": "garanties",
-      "description": "Nos produits sont garantis pour vous offrir la meilleure expérience.",
+      "description": "Produits certifiés et garantis pour vous offrir la meilleure expérience.",
       "icon": "🛡️"
     },
     {

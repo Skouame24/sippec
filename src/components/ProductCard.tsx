@@ -1,5 +1,8 @@
+'use client'
+
 import Link from 'next/link'
-import { ArrowRight, ExternalLink } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
+import { useRef, useState } from 'react'
 
 interface Produit {
   id: string
@@ -21,93 +24,124 @@ interface ProductCardProps {
 }
 
 export default function ProductCard({ produit, variant = 'default' }: ProductCardProps) {
-  const categoryColor = produit.categorie === 'peinture'
-    ? 'from-blue-500 to-blue-700'
-    : 'from-orange-500 to-orange-700'
+  const cardRef = useRef<HTMLDivElement>(null)
+  const [spotlight, setSpotlight] = useState({ x: 0, y: 0, active: false })
 
-  const categoryBg = produit.categorie === 'peinture'
-    ? 'bg-blue-50 text-sippec-blue border-blue-100'
-    : 'bg-orange-50 text-sippec-orange border-orange-100'
+  const categoryColor = produit.categorie === 'peinture'
+    ? 'from-brand-blue to-brand-cyan-vibrant'
+    : 'from-brand-blue to-brand-cyan'
+
+  const categoryBorder = produit.categorie === 'peinture'
+    ? 'border-brand-blue text-brand-blue bg-brand-blue/5'
+    : 'border-brand-cyan text-brand-cyan bg-brand-cyan/5'
+
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    if (!cardRef.current) return
+    const rect = cardRef.current.getBoundingClientRect()
+    setSpotlight({
+      x: e.clientX - rect.left,
+      y: e.clientY - rect.top,
+      active: true,
+    })
+  }
+
+  const handleMouseLeave = () => setSpotlight(s => ({ ...s, active: false }))
 
   return (
-    <div className={`group bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-xl hover:shadow-gray-200/50 transition-all duration-300 hover:-translate-y-1 ${variant === 'featured' ? 'ring-2 ring-sippec-blue ring-offset-2' : ''}`}>
-      {/* Image */}
-      <div className="relative h-48 overflow-hidden bg-gradient-to-br from-gray-100 to-gray-200">
+    <div
+      ref={cardRef}
+      onMouseMove={handleMouseMove}
+      onMouseLeave={handleMouseLeave}
+      className={`group relative bg-brand-concrete border border-brand-light-gray overflow-hidden hover:border-brand-cyan hover:-translate-y-1.5 hover:shadow-md transition-all duration-500 ease-out flex flex-col justify-between h-full rounded-none ${
+        variant === 'featured' ? 'border-2 border-brand-cyan' : ''
+      }`}
+    >
+      {/* ── Hover Spotlight (Vercel-style) */}
+      <div
+        className="absolute inset-0 pointer-events-none transition-opacity duration-300 z-10"
+        style={{
+          opacity: spotlight.active ? 1 : 0,
+          background: spotlight.active
+            ? `radial-gradient(220px circle at ${spotlight.x}px ${spotlight.y}px, rgba(0,168,230,0.07) 0%, transparent 75%)`
+            : 'none',
+        }}
+      />
+
+      {/* Image & Badges */}
+      <div className="relative h-56 overflow-hidden bg-brand-light-gray">
         <img
           src={produit.image}
           alt={produit.nom}
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-[1.03]"
           onError={(e) => {
             const target = e.target as HTMLImageElement
             target.style.display = 'none'
             target.parentElement!.classList.add(`bg-gradient-to-br`, ...categoryColor.split(' '))
           }}
         />
-        {/* Overlay gradient */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+        {/* Subtle overlay */}
+        <div className="absolute inset-0 bg-brand-dark-navy/5 pointer-events-none" />
 
-        {/* Badge */}
+        {/* Dynamic Badge */}
         {produit.badge && (
-          <div className="absolute top-3 left-3">
-            <span className="bg-sippec-orange text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">
-              {produit.badge}
-            </span>
+          <div className="absolute top-4 left-4 bg-brand-cyan text-white font-condensed font-black uppercase text-[9px] tracking-widest px-3 py-1 shadow-md">
+            {produit.badge}
           </div>
         )}
 
         {/* Category tag */}
-        <div className="absolute top-3 right-3">
-          <span className={`text-xs font-semibold px-2.5 py-1 rounded-full border bg-white/90 backdrop-blur-sm ${categoryBg}`}>
-            {produit.categorie === 'peinture' ? '🎨 Peinture' : '🔧 Plasturgie'}
+        <div className="absolute top-4 right-4">
+          <span className={`font-condensed text-[9px] font-bold uppercase tracking-widest border px-2.5 py-1 ${categoryBorder} backdrop-blur-sm bg-brand-concrete/90`}>
+            {produit.categorie === 'peinture' ? 'PEINTURE' : 'PLASTURGIE'}
           </span>
         </div>
       </div>
 
       {/* Content */}
-      <div className="p-5">
-        <div className="mb-1">
-          <p className="text-xs text-gray-400 font-medium uppercase tracking-wider">{produit.type}</p>
-          <h3 className="text-lg font-black text-gray-900 mt-0.5 group-hover:text-sippec-blue transition-colors">
+      <div className="p-6 flex-1 flex flex-col justify-between relative z-20">
+        <div className="mb-4">
+          <p className="font-condensed text-[10px] text-brand-steel font-bold uppercase tracking-widest mb-1.5">
+            {produit.type}
+          </p>
+          <h3 className="font-display text-2xl text-brand-ink tracking-wide uppercase group-hover:text-brand-cyan transition-colors">
             {produit.nom}
           </h3>
+          <p className="font-sans text-brand-steel text-xs leading-relaxed mt-2.5 line-clamp-2">
+            {produit.description}
+          </p>
         </div>
 
-        <p className="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">
-          {produit.description}
-        </p>
+        <div>
+          {/* Applications list */}
+          <div className="flex flex-wrap gap-1.5 mb-4">
+            {produit.applications.slice(0, 2).map((app) => (
+              <span key={app} className="font-condensed text-[9px] uppercase tracking-wider text-brand-steel bg-brand-light-gray/60 px-2 py-0.5 font-bold">
+                {app}
+              </span>
+            ))}
+          </div>
 
-        {/* Applications */}
-        <div className="flex flex-wrap gap-1.5 mb-4">
-          {produit.applications.slice(0, 3).map((app) => (
-            <span key={app} className="text-xs bg-gray-100 text-gray-600 px-2.5 py-1 rounded-full">
-              {app}
-            </span>
-          ))}
-          {produit.applications.length > 3 && (
-            <span className="text-xs bg-gray-100 text-gray-400 px-2.5 py-1 rounded-full">
-              +{produit.applications.length - 3}
-            </span>
-          )}
+          {/* Conditionnements */}
+          <div className="flex flex-wrap gap-1.5 mb-6 border-t border-brand-light-gray/40 pt-3">
+            {produit.conditionnements.slice(0, 3).map((cond) => (
+              <span key={cond} className="font-condensed text-[9px] font-black uppercase tracking-widest text-brand-ink bg-white border border-brand-light-gray px-2 py-0.5">
+                {cond}
+              </span>
+            ))}
+          </div>
+
+          {/* CTA with btn-glow */}
+          <Link
+            href={`/catalogue/${produit.slug}`}
+            className="btn-glow flex items-center justify-between w-full border border-brand-light-gray hover:border-brand-cyan text-brand-ink hover:text-white font-condensed font-black uppercase tracking-widest text-[10px] px-4 py-3 transition-colors bg-white hover:bg-brand-blue"
+          >
+            <span>Fiche technique</span>
+            <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1.5 transition-transform duration-300 ease-out" />
+          </Link>
         </div>
 
-        {/* Conditionnements */}
-        <div className="flex flex-wrap gap-1 mb-5">
-          {produit.conditionnements.slice(0, 4).map((cond) => (
-            <span key={cond} className={`text-xs font-medium px-2 py-0.5 rounded-md border ${categoryBg}`}>
-              {cond}
-            </span>
-          ))}
-        </div>
-
-        {/* CTA */}
-        <Link
-          href={`/catalogue/${produit.slug}`}
-          className="flex items-center justify-between w-full bg-gray-50 hover:bg-sippec-blue text-gray-700 hover:text-white px-4 py-3 rounded-xl font-semibold text-sm transition-all duration-200 group/btn"
-        >
-          <span>Voir le produit</span>
-          <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
-        </Link>
       </div>
+
     </div>
   )
 }

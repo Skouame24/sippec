@@ -1,26 +1,182 @@
 @import "tailwindcss";
 
+@theme {
+  /* Colors - Emotional Deep Blue & Cyan Palette */
+  --color-brand-dark-navy: #051124;  /* Deep ocean dark background */
+  --color-brand-blue: #005081;       /* Official main blue */
+  --color-brand-cyan: #00a8e6;       /* Official sky blue accent */
+  --color-brand-cyan-vibrant: #1a95cf; /* Vibrant interactive blue */
+  --color-brand-concrete: #f8f9fa;   /* Clean soft background */
+  --color-brand-light-gray: #e9ecef; /* Thin borders */
+  --color-brand-ink: #0b1523;        /* Readable dark navy for text */
+  --color-brand-orange: #E8521A;     /* Warning/Accent highlights */
+
+  /* Backward Compatibility */
+  --color-sippec-blue: #005081;
+  --color-sippec-orange: #00a8e6;    /* Remapped to Cyan for the new visual theme */
+  --color-sippec-dark: #051124;
+
+  /* Font Families */
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-bebas), sans-serif;
+  --font-condensed: var(--font-barlow), sans-serif;
+}
+
+/* Base resets & utilities */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8f9fa; /* brand-concrete */
+  --foreground: #0b1523; /* brand-ink */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  /* scroll-behavior: smooth handled by Lenis */
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Restore cursor on touch devices — CustomCursor removed */
+@media (pointer: coarse) {
+  body {
+    cursor: auto;
+  }
+}
+
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #e9ecef;
+}
+::-webkit-scrollbar-thumb {
+  background: #00a8e6; /* cyan brand line */
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #005081;
+}
+
+/* Text outline for monumental numbers (constructivist style) */
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(11, 21, 35, 0.15);
+}
+.text-outline-white {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.15);
+}
+
+/* Glow effect representing flowing energy/water/paint */
+.glow-cyan {
+  box-shadow: 0 0 25px rgba(0, 168, 230, 0.25);
+}
+.glow-text-cyan {
+  text-shadow: 0 0 10px rgba(0, 168, 230, 0.4);
+}
+
+/* Custom animations for premium industrial feel */
+@keyframes revealVertical {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+
+@keyframes drawHorizontal {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes textReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-reveal-vertical {
+  animation: revealVertical 0.8s cubic-bezier(0.85, 0, 0.15, 1) forwards;
+  transform-origin: top;
+}
+
+.animate-draw-horizontal {
+  animation: drawHorizontal 1s cubic-bezier(0.85, 0, 0.15, 1) forwards;
+  transform-origin: left;
+}
+
+.animate-text-reveal {
+  animation: textReveal 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Blueprint grid pattern */
+.bg-dot-grid {
+  background-size: 24px 24px;
+  background-image: radial-gradient(rgba(0, 80, 129, 0.06) 1px, transparent 1px);
+}
+.bg-dot-grid-white {
+  background-size: 24px 24px;
+  background-image: radial-gradient(rgba(0, 168, 230, 0.08) 1px, transparent 1px);
+}
+
+/* Glassmorphism overrides to maintain solidity */
+.glass-solid {
+  background: rgba(5, 17, 36, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* ── Aurora Animated Blobs ──────────────────────────────────── */
+@keyframes aurora-drift-1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%       { transform: translate(4%, 6%) scale(1.06); }
+  66%       { transform: translate(-3%, 4%) scale(0.97); }
+}
+@keyframes aurora-drift-2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%       { transform: translate(-5%, -4%) scale(1.04); }
+  66%       { transform: translate(3%, -6%) scale(1.08); }
+}
+@keyframes aurora-drift-3 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%       { transform: translate(-4%, 5%) scale(1.05); }
+}
+
+/* ── Button Glow ─────────────────────────────────────────────── */
+.btn-glow {
+  transition: box-shadow 0.4s ease, transform 0.2s ease;
+}
+.btn-glow:hover {
+  box-shadow:
+    0 0 0 2px rgba(0, 168, 230, 0.22),
+    0 0 18px rgba(0, 168, 230, 0.10),
+    0 4px 20px rgba(0, 80, 129, 0.06);
+}
+
+/* ── SVG Icon draw animation ─────────────────────────────────── */
+@keyframes draw-path {
+  from { stroke-dashoffset: 1; }
+  to   { stroke-dashoffset: 0; }
+}
+.icon-draw path,
+.icon-draw circle,
+.icon-draw rect,
+.icon-draw line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  pathLength: 1;
+}
+.icon-draw.in-view path,
+.icon-draw.in-view circle,
+.icon-draw.in-view rect,
+.icon-draw.in-view line {
+  animation: draw-path 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }

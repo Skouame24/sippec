@@ -2,114 +2,218 @@
 
 import Link from 'next/link'
 import { useState, useEffect } from 'react'
-import { Menu, X, ChevronDown, Phone } from 'lucide-react'
-
-const navLinks = [
-  {
-    label: 'Peinture',
-    href: '/catalogue?categorie=peinture',
-    sub: [
-      { label: 'Solutions Intérieur', href: '/catalogue?categorie=peinture&sous=revetement-interieur' },
-      { label: 'Solutions Extérieur', href: '/catalogue?categorie=peinture&sous=revetement-exterieur' },
-      { label: 'Anticorrosion', href: '/catalogue?categorie=peinture&sous=anticorrosion' },
-      { label: 'Traitement de Surface', href: '/catalogue?categorie=peinture&sous=traitement-surface' },
-    ]
-  },
-  {
-    label: 'Plasturgie',
-    href: '/catalogue?categorie=plasturgie',
-    sub: [
-      { label: 'Gestion de l\'Eau', href: '/catalogue?categorie=plasturgie&sous=gestion-eau' },
-      { label: 'Stockage d\'Eau', href: '/catalogue?categorie=plasturgie&sous=stockage-eau' },
-    ]
-  },
-  { label: 'À propos', href: '/a-propos' },
-  { label: 'Contact', href: '/contact' },
-]
+import { Menu, X, ChevronDown, Phone, FileText, GraduationCap, Compass, Briefcase, ArrowRight, Calculator, Paintbrush } from 'lucide-react'
+import { motion, AnimatePresence } from 'framer-motion'
+import Magnetic from '@/components/Magnetic'
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
-  const [activeDropdown, setActiveDropdown] = useState<string | null>(null)
+  const [showMegaMenu, setShowMegaMenu] = useState(false)
 
   useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 20)
-    window.addEventListener('scroll', handleScroll)
+    const handleScroll = () => setScrolled(window.scrollY > 10)
+    window.addEventListener('scroll', handleScroll, { passive: true })
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
   return (
-    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-      scrolled ? 'bg-white/95 backdrop-blur-md shadow-lg' : 'bg-transparent'
-    }`}>
+    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
+      ? 'bg-white/90 backdrop-blur-md border-b border-brand-light-gray/60 shadow-sm'
+      : 'bg-transparent border-b border-transparent'
+      }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 bg-gradient-to-br from-sippec-blue to-blue-700 rounded-xl flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
-              <span className="text-white font-black text-sm">S</span>
-            </div>
-            <div>
-              <span className={`font-black text-xl tracking-tight transition-colors ${scrolled ? 'text-sippec-blue' : 'text-white'}`}>
-                SIPPEC
-              </span>
-              <div className={`text-xs font-medium transition-colors ${scrolled ? 'text-gray-500' : 'text-blue-200'}`}>
-                Côte d'Ivoire
-              </div>
-            </div>
+        <div className="flex items-center justify-between h-16">
+
+          {/* Logo & Brand - Using Official logo.svg */}
+          <Link href="/" className="flex items-center gap-3 group shrink-0">
+            <img
+              src="/logo.svg"
+              alt="SIPPEC"
+              className="h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+            />
           </Link>
 
-          {/* Nav Desktop */}
-          <nav className="hidden lg:flex items-center gap-1">
-            {navLinks.map((link) => (
-              <div key={link.label} className="relative group"
-                onMouseEnter={() => link.sub && setActiveDropdown(link.label)}
-                onMouseLeave={() => setActiveDropdown(null)}
-              >
-                <Link
-                  href={link.href}
-                  className={`flex items-center gap-1 px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200 ${
-                    scrolled
-                      ? 'text-gray-700 hover:text-sippec-blue hover:bg-blue-50'
-                      : 'text-white/90 hover:text-white hover:bg-white/10'
-                  }`}
-                >
-                  {link.label}
-                  {link.sub && <ChevronDown className="w-3 h-3 opacity-60" />}
-                </Link>
+          {/* Desktop Nav - Clean, soft type */}
+          <nav className="hidden lg:flex items-center gap-1 h-full">
 
-                {/* Dropdown */}
-                {link.sub && activeDropdown === link.label && (
-                  <div className="absolute top-full left-0 mt-1 w-52 bg-white rounded-2xl shadow-xl border border-gray-100 py-2 animate-in fade-in slide-in-from-top-2 duration-150">
-                    {link.sub.map((sub) => (
-                      <Link key={sub.label} href={sub.href}
-                        className="block px-4 py-2.5 text-sm text-gray-700 hover:text-sippec-blue hover:bg-blue-50 transition-colors mx-1 rounded-xl"
-                      >
-                        {sub.label}
-                      </Link>
-                    ))}
-                  </div>
+            {/* Solutions Dropdown Menu */}
+            <div
+              className="relative h-full flex items-center"
+              onMouseEnter={() => setShowMegaMenu(true)}
+              onMouseLeave={() => setShowMegaMenu(false)}
+            >
+              <button
+                className="flex items-center gap-1 px-4 py-2 font-sans text-[13px] tracking-wide font-medium text-brand-ink/80 hover:text-brand-cyan transition-colors relative h-full"
+              >
+                <span>Solutions</span>
+                <ChevronDown className={`w-3.5 h-3.5 opacity-55 transition-transform duration-300 ${showMegaMenu ? 'rotate-180 text-brand-cyan' : ''}`} />
+                <span className={`absolute bottom-0 left-4 right-4 h-[1.5px] bg-brand-cyan/80 transition-transform duration-300 origin-left ${showMegaMenu ? 'scale-x-100' : 'scale-x-0'}`} />
+              </button>
+
+              {/* Full-width Mega Menu Dropdown */}
+              <AnimatePresence>
+                {showMegaMenu && (
+                  <motion.div
+                    initial={{ opacity: 0, y: -8, scale: 0.99, x: '-40%' }}
+                    animate={{ opacity: 1, y: 0, scale: 1, x: '-40%' }}
+                    exit={{ opacity: 0, y: -6, scale: 0.99, x: '-40%' }}
+                    transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
+                    className="absolute top-[calc(100%-1px)] left-1/2 w-[80vw] max-w-4xl bg-white border border-brand-light-gray shadow-xl p-8 rounded-none z-50 origin-top"
+                  >
+                    <div className="grid grid-cols-12 gap-8 items-stretch">
+
+                      {/* Column 1: Peinture */}
+                      <div className="col-span-4 border-r border-brand-light-gray/40 pr-6 flex flex-col justify-between">
+                        <div>
+                          <span className="font-display text-base text-brand-blue tracking-wider block mb-1">01. DIVISION PEINTURE</span>
+                          <span className="font-sans text-[9px] font-bold text-brand-cyan uppercase tracking-widest block mb-4">REVÊTEMENTS & DÉCORATION</span>
+                          <p className="font-sans text-brand-steel text-xs leading-relaxed mb-6">
+                            Peintures premium (Royal & Champion), enduits de lissage et protections industrielles.
+                          </p>
+
+                          <div className="space-y-3.5">
+                            {[
+                              ['Solutions Intérieures', '/catalogue?categorie=peinture&sous=revetement-interieur'],
+                              ['Solutions Extérieures', '/catalogue?categorie=peinture&sous=revetement-exterieur'],
+                              ['Anticorrosion & Industrie', '/catalogue?categorie=peinture&sous=anticorrosion'],
+                            ].map(([lbl, url]) => (
+                              <Link key={lbl} href={url} className="font-sans text-[12px] text-brand-ink/80 hover:text-brand-cyan font-medium block transition-colors">
+                                {lbl}
+                              </Link>
+                            ))}
+                          </div>
+                        </div>
+
+                        <div className="mt-8 pt-4 border-t border-brand-light-gray/30">
+                          <Link href="/catalogue?categorie=peinture" className="group inline-flex items-center gap-2 font-sans text-[11px] text-brand-steel hover:text-brand-cyan transition-colors">
+                            <FileText className="w-3.5 h-3.5 opacity-60" />
+                            <span>Télécharger le nuancier</span>
+                          </Link>
+                        </div>
+                      </div>
+
+                      {/* Column 2: Plasturgie */}
+                      <div className="col-span-4 border-r border-brand-light-gray/40 pr-6 flex flex-col justify-between">
+                        <div>
+                          <span className="font-display text-base text-brand-blue tracking-wider block mb-1">02. DIVISION PLASTURGIE</span>
+                          <span className="font-sans text-[9px] font-bold text-brand-cyan uppercase tracking-widest block mb-4">CONDUITS & STOCKAGE</span>
+                          <p className="font-sans text-brand-steel text-xs leading-relaxed mb-6">
+                            Extrusion de tubes PVC/PE pour les réseaux et cuves de stockage de 200L à 5000L.
+                          </p>
+
+                          <div className="space-y-3.5">
+                            {[
+                              ['Tubes PVC & Accessoires', '/catalogue?categorie=plasturgie&sous=gestion-eau'],
+                              ['Réseaux PE Alimentaires', '/catalogue?categorie=plasturgie&sous=gestion-eau'],
+                              ['Cuves de Stockage d\'eau', '/catalogue?categorie=plasturgie&sous=stockage-eau'],
+                            ].map(([lbl, url]) => (
+                              <Link key={lbl} href={url} className="font-sans text-[12px] text-brand-ink/80 hover:text-brand-cyan font-medium block transition-colors">
+                                {lbl}
+                              </Link>
+                            ))}
+                          </div>
+                        </div>
+
+                        <div className="mt-8 pt-4 border-t border-brand-light-gray/30">
+                          <Link href="/catalogue?categorie=plasturgie" className="group inline-flex items-center gap-2 font-sans text-[11px] text-brand-steel hover:text-brand-cyan transition-colors">
+                            <FileText className="w-3.5 h-3.5 opacity-60" />
+                            <span>Fiches Techniques PVC</span>
+                          </Link>
+                        </div>
+                      </div>
+
+                      {/* Column 3: Resources & Corporate callout */}
+                      <div className="col-span-4 flex flex-col justify-between pl-2">
+                        <div className="border border-brand-light-gray bg-brand-concrete/50 p-5">
+                          <span className="text-brand-cyan block mb-2">
+                            <GraduationCap className="w-5 h-5" />
+                          </span>
+                          <span className="font-display text-base text-brand-ink tracking-wider block mb-1">SIPPEC ACADÉMIE</span>
+                          <p className="font-sans text-brand-steel text-[11px] leading-relaxed mb-4">
+                            Centre de formation technique gratuit. Nous qualifions les peintres et plombiers locaux.
+                          </p>
+                          <Link href="/a-propos#dates" className="font-sans text-[11px] font-bold text-brand-cyan hover:text-brand-blue flex items-center gap-1">
+                            <span>S'inscrire</span>
+                            <ArrowRight className="w-3.5 h-3.5" />
+                          </Link>
+                        </div>
+
+                        {/* Secondary corporate sublinks */}
+                        <div className="grid grid-cols-2 gap-x-4 gap-y-2.5 pt-6 border-t border-brand-light-gray/30">
+                          {([
+                            ['Réseau Commercial', '/reseau-commercial', Compass],
+                            ['Simulateur de teintes', '/simulateur', Paintbrush],
+                            ['Calculateur matières', '/calculateur', Calculator],
+                            ['Carrières', '/carrieres', Briefcase],
+                          ] as [string, string, any][]).map(([lbl, url, Icon]) => (
+                            <Link key={lbl} href={url} className="flex items-center gap-2 font-sans text-[11px] text-brand-steel hover:text-brand-cyan transition-colors">
+                              <Icon className="w-3.5 h-3.5 opacity-60" />
+                              <span>{lbl}</span>
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+
+                    </div>
+                  </motion.div>
                 )}
-              </div>
-            ))}
+              </AnimatePresence>
+            </div>
+
+            {/* Direct pages */}
+            <Link
+              href="/a-propos"
+              className="flex items-center px-4 py-2 font-sans text-[13px] font-medium text-brand-ink/80 hover:text-brand-cyan transition-colors"
+            >
+              Notre histoire
+            </Link>
+
+            <Link
+              href="/reseau-commercial"
+              className="flex items-center px-4 py-2 font-sans text-[13px] font-medium text-brand-ink/80 hover:text-brand-cyan transition-colors"
+            >
+              Réseau commercial
+            </Link>
+
+            <Link
+              href="/carrieres"
+              className="flex items-center px-4 py-2 font-sans text-[13px] font-medium text-brand-ink/80 hover:text-brand-cyan transition-colors"
+            >
+              Carrières
+            </Link>
+
+            <Link
+              href="/contact"
+              className="flex items-center px-4 py-2 font-sans text-[13px] font-medium text-brand-ink/80 hover:text-brand-cyan transition-colors"
+            >
+              Contact
+            </Link>
           </nav>
 
-          {/* CTA + Mobile */}
-          <div className="flex items-center gap-3">
-            <a href="tel:+22527217547" className={`hidden md:flex items-center gap-2 text-sm font-semibold transition-colors ${
-              scrolled ? 'text-sippec-orange hover:text-orange-600' : 'text-orange-300 hover:text-white'
-            }`}>
-              <Phone className="w-4 h-4" />
-              <span className="hidden lg:block">+225 27 21 75 47 00</span>
-            </a>
-            <Link href="/contact"
-              className="hidden md:block bg-sippec-orange hover:bg-orange-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 hover:scale-105 shadow-md hover:shadow-orange-200"
+          {/* CTA / Phone */}
+          <div className="flex items-center gap-4 shrink-0">
+            <a
+              href="tel:+22527217547"
+              className="hidden md:flex items-center gap-2 font-sans text-[12px] font-semibold text-brand-steel hover:text-brand-cyan transition-colors"
             >
-              Devis gratuit
-            </Link>
+              <Phone className="w-3.5 h-3.5 opacity-60" />
+              <span>+225 27 21 75 47</span>
+            </a>
+
+            <Magnetic strength={0.4}>
+              <Link
+                href="/contact"
+                className="hidden md:block bg-brand-cyan hover:bg-brand-blue text-white font-sans text-xs font-semibold px-5 py-2 transition-all duration-300 shadow-sm shadow-brand-cyan/10"
+              >
+                Contact
+              </Link>
+            </Magnetic>
+
+            {/* Mobile menu trigger */}
             <button
               onClick={() => setOpen(!open)}
-              className={`lg:hidden p-2 rounded-xl transition-colors ${scrolled ? 'text-gray-700 hover:bg-gray-100' : 'text-white hover:bg-white/10'}`}
+              className="lg:hidden p-1.5 text-brand-ink hover:text-brand-cyan transition-colors"
             >
               {open ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -117,43 +221,96 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Menu */}
-      {open && (
-        <div className="lg:hidden bg-white border-t border-gray-100 shadow-xl">
-          <div className="max-w-7xl mx-auto px-4 py-4 space-y-1">
-            {navLinks.map((link) => (
-              <div key={link.label}>
-                <Link href={link.href}
-                  onClick={() => setOpen(false)}
-                  className="block px-4 py-3 text-gray-700 font-semibold hover:text-sippec-blue hover:bg-blue-50 rounded-xl transition-colors"
-                >
-                  {link.label}
-                </Link>
-                {link.sub && (
-                  <div className="ml-4 space-y-1">
-                    {link.sub.map((sub) => (
-                      <Link key={sub.label} href={sub.href}
-                        onClick={() => setOpen(false)}
-                        className="block px-4 py-2 text-sm text-gray-500 hover:text-sippec-blue hover:bg-blue-50 rounded-xl transition-colors"
-                      >
-                        {sub.label}
-                      </Link>
-                    ))}
-                  </div>
-                )}
+      {/* Mobile Menu Panel */}
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: 'auto', opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+            className="lg:hidden bg-brand-concrete border-b border-brand-light-gray shadow-lg overflow-hidden"
+          >
+            <div className="max-w-7xl mx-auto px-4 py-4 space-y-1">
+
+              <div className="border-b border-brand-light-gray/40 py-1">
+                <span className="block px-4 py-1 font-display text-sm text-brand-blue uppercase tracking-wider">
+                  01. Division Peinture
+                </span>
+                <div className="pl-6 space-y-2 pb-2">
+                  {[
+                    ['Solutions Intérieures', '/catalogue?categorie=peinture&sous=revetement-interieur'],
+                    ['Solutions Extérieures', '/catalogue?categorie=peinture&sous=revetement-exterieur'],
+                    ['Anticorrosion', '/catalogue?categorie=peinture&sous=anticorrosion'],
+                  ].map(([lbl, url]) => (
+                    <Link key={lbl} href={url} onClick={() => setOpen(false)} className="block px-4 py-1 font-sans text-[12px] text-brand-steel hover:text-brand-cyan">
+                      {lbl}
+                    </Link>
+                  ))}
+                </div>
               </div>
-            ))}
-            <div className="pt-3 border-t border-gray-100">
-              <Link href="/contact"
-                onClick={() => setOpen(false)}
-                className="block text-center bg-sippec-orange text-white px-5 py-3 rounded-xl font-bold hover:bg-orange-600 transition-colors"
-              >
-                Demander un devis gratuit
-              </Link>
+
+              <div className="border-b border-brand-light-gray/40 py-1">
+                <span className="block px-4 py-1 font-display text-sm text-brand-blue uppercase tracking-wider">
+                  02. Division Plasturgie
+                </span>
+                <div className="pl-6 space-y-2 pb-2">
+                  {[
+                    ['Tubes PVC', '/catalogue?categorie=plasturgie&sous=gestion-eau'],
+                    ['Réseaux PE', '/catalogue?categorie=plasturgie&sous=gestion-eau'],
+                    ['Cuves de Stockage', '/catalogue?categorie=plasturgie&sous=stockage-eau'],
+                  ].map(([lbl, url]) => (
+                    <Link key={lbl} href={url} onClick={() => setOpen(false)} className="block px-4 py-1 font-sans text-[12px] text-brand-steel hover:text-brand-cyan">
+                      {lbl}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              <div className="py-2 border-b border-brand-light-gray/40">
+                <Link
+                  href="/a-propos"
+                  onClick={() => setOpen(false)}
+                  className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
+                >
+                  Notre histoire
+                </Link>
+                <Link
+                  href="/reseau-commercial"
+                  onClick={() => setOpen(false)}
+                  className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
+                >
+                  Réseau commercial
+                </Link>
+                <Link
+                  href="/carrieres"
+                  onClick={() => setOpen(false)}
+                  className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
+                >
+                  Carrières
+                </Link>
+                <Link
+                  href="/contact"
+                  onClick={() => setOpen(false)}
+                  className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
+                >
+                  Contact
+                </Link>
+              </div>
+
+              <div className="pt-4 px-4">
+                <Link
+                  href="/contact"
+                  onClick={() => setOpen(false)}
+                  className="block text-center bg-brand-cyan text-white font-sans text-xs font-semibold py-2.5 hover:bg-brand-blue transition-colors"
+                >
+                  Demander un devis
+                </Link>
+              </div>
             </div>
-          </div>
-        </div>
-      )}
+          </motion.div>
+        )}
+      </AnimatePresence>
     </header>
   )
 }

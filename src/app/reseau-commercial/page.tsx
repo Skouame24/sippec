@@ -195,7 +195,7 @@ export default function ReseauCommercialPage() {
       </section>
 
       {/* ── 2. FULL-SCREEN BACKGROUND VIDEO BANNER (SIPPEC CAMION) ────────── */}
-      <section className="relative w-full h-[85vh] md:h-[100vh] bg-brand-dark-navy overflow-hidden border-b border-brand-light-gray/60">
+      <section className="relative w-full h-[90vh] md:h-[110vh] bg-brand-dark-navy overflow-hidden border-b border-brand-light-gray/60">
         <video
           ref={videoRef}
           src="/notre-histoire-video.mp4"
@@ -298,7 +298,7 @@ export default function ReseauCommercialPage() {
           <div className="grid lg:grid-cols-12 gap-16 items-center">
             
             {/* Left side: Large metrics block with individual stagger reveals */}
-            <div className="lg:col-span-4 space-y-6">
+            <div className="lg:col-span-3 space-y-6">
               {[
                 { value: stats.villes, suffix: '', label: "Villes majeures en Côte d'Ivoire", desc: "Un réseau logistique interconnecté reliant Abidjan aux dépôts régionaux." },
                 { value: stats.pays, suffix: '', label: "Pays d'exportation en Afrique", desc: "Exportation active conforme aux normes UEMOA et CEDEAO." },
@@ -316,7 +316,7 @@ export default function ReseauCommercialPage() {
                   
                   <div className="flex items-baseline gap-2 mb-2">
                     <span className="font-display text-5xl sm:text-6xl text-brand-blue leading-none">
-                      {st.value < 10 ? `0${st.value}` : st.value}
+                      {st.value}
                     </span>
                     <span className="font-display text-4xl text-brand-cyan leading-none">{st.suffix}</span>
                   </div>
@@ -337,7 +337,7 @@ export default function ReseauCommercialPage() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:col-span-8"
+              className="lg:col-span-9"
             >
               <div className="bg-white border border-brand-light-gray p-6 sm:p-8 shadow-2xl relative group">
                 <div className="absolute top-0 right-0 w-12 h-12 border-t-2 border-r-2 border-brand-light-gray/40 group-hover:border-brand-cyan transition-colors" />
@@ -347,7 +347,7 @@ export default function ReseauCommercialPage() {
                   <img
                     src="/sippec-presence-afrique-cote-divoire.jpg"
                     alt="Carte de la présence de SIPPEC en Côte d'Ivoire et Afrique de l'Ouest"
-                    className="w-full h-auto object-contain scale-100 transition-all duration-75"
+                    className="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-[1.03]"
                   />
                 </div>
                 
@@ -401,23 +401,133 @@ export default function ReseauCommercialPage() {
 
           {/* Two distinct side-by-side cards: National & International */}
           <div className="grid md:grid-cols-2 gap-8 mb-16 items-stretch">
-            <PartnerCard
-              type="national"
-              badge="LANCEMENT DE DOSSIER NATIONAL (CÔTE D'IVOIRE)"
-              title="Devenir Distributeur National"
-              description="Vous êtes propriétaire d’un magasin détaillant ou d’une quincaillerie en Côte d’Ivoire, ou vous avez une expérience solide de la vente au détail. Commercialisez nos solutions peintures (Champion, Royal) et Plasturgie avec l'appui logistique et technique permanent de nos équipes."
-              formUrl="/contact?service=commercial&message=Demande%20de%20partenariat%20distributeur%20national%20cote%20d%20ivoire#contact-form"
-              ctaText="Dossier National (CI)"
-            />
-            
-            <PartnerCard
-              type="international"
-              badge="OPPORTUNITÉ COMMERCIALE EXPORT (INTERNATIONAL)"
-              title="Partenariat Export & UEMOA"
-              description="Vous êtes implanté ou souhaitez vous implanter sur un marché de la construction en Afrique de l'Ouest (Mali, Burkina Faso, Guinée...). Accédez à des opportunités d’échanges commerciaux à l’international et bénéficiez de l'accompagnement complet d'une structure industrielle leader."
-              formUrl="/contact?service=commercial&message=Demande%20de%20partenariat%20distributeur%20international%20export#contact-form"
-              ctaText="Dossier International"
-            />
+            {/* CARD 1: National (Côte d'Ivoire) */}
+            <TiltCard intensity={4} className="w-full flex">
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+                className="bg-white border border-brand-light-gray p-8 md:p-10 flex flex-col justify-between h-full w-full relative overflow-hidden shadow-xl group hover:border-brand-cyan/70 transition-all duration-300"
+              >
+                {/* Outline focus corners */}
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-2 border-r-2 border-brand-cyan/20 group-hover:border-brand-cyan transition-colors" />
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-2 border-l-2 border-brand-cyan/20 group-hover:border-brand-cyan transition-colors" />
+
+                <div className="relative z-10 flex-1 flex flex-col justify-between">
+                  <div>
+                    <div className="flex items-center gap-2 mb-4">
+                      <span className="w-2 h-2 bg-brand-cyan rounded-full" />
+                      <span className="font-condensed text-[10px] font-black tracking-widest text-brand-cyan uppercase block">
+                        CÔTE D'IVOIRE // PROGRAMME LOCAL
+                      </span>
+                    </div>
+                    
+                    <h3 className="font-display text-3xl text-brand-ink uppercase tracking-wide mb-4">
+                      Lancement de Dossier de Partenariat
+                    </h3>
+                    
+                    <p className="font-sans text-brand-steel text-sm leading-relaxed mb-6">
+                      Vous êtes propriétaire d’un magasin détaillant ou d’une quincaillerie en Côte d’Ivoire, ou vous souhaitez vous établir avec une activité solide de la vente au détail. Commercialisez nos solutions peintures (Champion, Royal) et Plasturgie avec l'appui logistique et technique permanent de nos équipes.
+                    </p>
+
+                    <div className="border-t border-brand-light-gray/60 pt-4 mb-8">
+                      <span className="font-condensed text-[9px] font-bold tracking-wider text-brand-ink uppercase block mb-3">CRITÈRES & AVANTAGES NATIONAUX :</span>
+                      <ul className="space-y-2.5">
+                        <li className="flex items-start gap-2.5 text-xs text-brand-steel">
+                          <span className="w-1.5 h-1.5 rounded-full bg-brand-cyan mt-1.5 flex-shrink-0" />
+                          <span>Disposer d'un local commercial dans une zone à fort trafic.</span>
+                        </li>
+                        <li className="flex items-start gap-2.5 text-xs text-brand-steel">
+                          <span className="w-1.5 h-1.5 rounded-full bg-brand-cyan mt-1.5 flex-shrink-0" />
+                          <span>Approvisionnement prioritaire et tarifs dégressifs.</span>
+                        </li>
+                        <li className="flex items-start gap-2.5 text-xs text-brand-steel">
+                          <span className="w-1.5 h-1.5 rounded-full bg-brand-cyan mt-1.5 flex-shrink-0" />
+                          <span>Mise à disposition gratuite de kits PLV et de supports physiques.</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div className="pt-2">
+                    <Magnetic strength={0.25}>
+                      <Link 
+                        href="/contact?service=commercial&message=Demande%20de%20partenariat%20distributeur%20national%20cote%20d%20ivoire#contact-form"
+                        className="group inline-flex items-center justify-between gap-8 text-white font-condensed font-black tracking-widest text-xs uppercase px-8 py-4 bg-brand-blue border border-brand-blue hover:bg-brand-cyan hover:border-brand-cyan transition-all"
+                      >
+                        <span>Devenir Distributeur CI</span>
+                        <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" />
+                      </Link>
+                    </Magnetic>
+                  </div>
+                </div>
+              </motion.div>
+            </TiltCard>
+
+            {/* CARD 2: International (Export) */}
+            <TiltCard intensity={4} className="w-full flex">
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+                className="bg-white border border-brand-light-gray p-8 md:p-10 flex flex-col justify-between h-full w-full relative overflow-hidden shadow-xl group hover:border-brand-orange/70 transition-all duration-300"
+              >
+                {/* Outline focus corners */}
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-2 border-r-2 border-brand-orange/20 group-hover:border-brand-orange transition-colors" />
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-2 border-l-2 border-brand-orange/20 group-hover:border-brand-orange transition-colors" />
+
+                <div className="relative z-10 flex-1 flex flex-col justify-between">
+                  <div>
+                    <div className="flex items-center gap-2 mb-4">
+                      <span className="w-2 h-2 bg-brand-orange rounded-full" />
+                      <span className="font-condensed text-[10px] font-black tracking-widest text-brand-orange block uppercase mb-4">
+                        OPPORTUNITÉ INTERNATIONALE // EXPORT ET UEMOA
+                      </span>
+                    </div>
+                    
+                    <h3 className="font-display text-3xl text-brand-ink uppercase tracking-wide mb-4">
+                      Échanges & Distribution Export
+                    </h3>
+                    
+                    <p className="font-sans text-brand-steel text-sm leading-relaxed mb-6">
+                      Vous avez une bonne connaissance du marché de la construction dans lequel vous êtes déjà établis ou vous souhaitez vous établir à l'étranger. Devenez distributeur international des produits SIPPEC. Vous profiterez ainsi de l'appui d'une structure complète de soutien assurée par l'équipe SIPPEC tout entière.
+                    </p>
+
+                    <div className="border-t border-brand-light-gray/60 pt-4 mb-8">
+                      <span className="font-condensed text-[9px] font-bold tracking-wider text-brand-ink uppercase block mb-3">SERVICES & SUPPORTS EXPORT :</span>
+                      <ul className="space-y-2.5">
+                        <li className="flex items-start gap-2.5 text-xs text-brand-steel">
+                          <span className="w-1.5 h-1.5 rounded-full bg-brand-orange mt-1.5 flex-shrink-0" />
+                          <span>Logistique internationale intégrée et expéditions optimisées.</span>
+                        </li>
+                        <li className="flex items-start gap-2.5 text-xs text-brand-steel">
+                          <span className="w-1.5 h-1.5 rounded-full bg-brand-orange mt-1.5 flex-shrink-0" />
+                          <span>Conditions commerciales spécifiques et facturation Hors-Taxes.</span>
+                        </li>
+                        <li className="flex items-start gap-2.5 text-xs text-brand-steel">
+                          <span className="w-1.5 h-1.5 rounded-full bg-brand-orange mt-1.5 flex-shrink-0" />
+                          <span>Assistance technique et formation des applicateurs locaux.</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div className="pt-2">
+                    <Magnetic strength={0.25}>
+                      <Link 
+                        href="/contact?service=commercial&message=Demande%20de%20partenariat%20distributeur%20international%20export#contact-form"
+                        className="group inline-flex items-center justify-between gap-8 text-white font-condensed font-black tracking-widest text-xs uppercase px-8 py-4 bg-brand-orange border border-brand-orange hover:bg-brand-orange/90 hover:border-brand-orange/90 transition-all"
+                      >
+                        <span>Dossier International</span>
+                        <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform" />
+                      </Link>
+                    </Magnetic>
+                  </div>
+                </div>
+              </motion.div>
+            </TiltCard>
           </div>
 
           {/* Grid Quadrant - Fine borders with stagger reveals */}

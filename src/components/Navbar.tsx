@@ -10,6 +10,8 @@ export default function Navbar() {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [showMegaMenu, setShowMegaMenu] = useState(false)
+  const [showServicesMenu, setShowServicesMenu] = useState(false)
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false)
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 10)
@@ -133,7 +135,7 @@ export default function Navbar() {
                           <p className="font-sans text-brand-steel text-[11px] leading-relaxed mb-4">
                             Centre de formation technique gratuit. Nous qualifions les peintres et plombiers locaux.
                           </p>
-                          <Link href="/a-propos#dates" className="font-sans text-[11px] font-bold text-brand-cyan hover:text-brand-blue flex items-center gap-1">
+                          <Link href="/academie#inscription" className="font-sans text-[11px] font-bold text-brand-cyan hover:text-brand-blue flex items-center gap-1">
                             <span>S'inscrire</span>
                             <ArrowRight className="w-3.5 h-3.5" />
                           </Link>
@@ -169,6 +171,48 @@ export default function Navbar() {
               Notre histoire
             </Link>
 
+            {/* Services Dropdown Menu */}
+            <div
+              className="relative h-full flex items-center"
+              onMouseEnter={() => setShowServicesMenu(true)}
+              onMouseLeave={() => setShowServicesMenu(false)}
+            >
+              <button
+                className="flex items-center gap-1 px-4 py-2 font-sans text-[13px] tracking-wide font-medium text-brand-ink/80 hover:text-brand-cyan transition-colors relative h-full cursor-pointer"
+              >
+                <span>Services</span>
+                <ChevronDown className={`w-3.5 h-3.5 opacity-55 transition-transform duration-300 ${showServicesMenu ? 'rotate-180 text-brand-cyan' : ''}`} />
+                <span className={`absolute bottom-0 left-4 right-4 h-[1.5px] bg-brand-cyan/80 transition-transform duration-300 origin-left ${showServicesMenu ? 'scale-x-100' : 'scale-x-0'}`} />
+              </button>
+
+              <AnimatePresence>
+                {showServicesMenu && (
+                  <motion.div
+                    initial={{ opacity: 0, y: 8, scale: 0.98 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: 6, scale: 0.98 }}
+                    transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
+                    className="absolute top-[calc(100%-1px)] left-0 w-52 bg-white border border-brand-light-gray shadow-xl p-4 z-50 origin-top-left"
+                  >
+                    <div className="flex flex-col gap-2.5">
+                      <Link 
+                        href="/garanties" 
+                        className="font-sans text-[12px] text-brand-ink/85 hover:text-brand-cyan font-medium block transition-colors"
+                      >
+                        Les garanties Sippec
+                      </Link>
+                      <Link 
+                        href="/academie" 
+                        className="font-sans text-[12px] text-brand-ink/85 hover:text-brand-cyan font-medium block transition-colors"
+                      >
+                        Sippec Académie
+                      </Link>
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
             <Link
               href="/reseau-commercial"
               className="flex items-center px-4 py-2 font-sans text-[13px] font-medium text-brand-ink/80 hover:text-brand-cyan transition-colors"
@@ -181,13 +225,6 @@ export default function Navbar() {
               className="flex items-center px-4 py-2 font-sans text-[13px] font-medium text-brand-ink/80 hover:text-brand-cyan transition-colors"
             >
               Carrières
-            </Link>
-
-            <Link
-              href="/contact"
-              className="flex items-center px-4 py-2 font-sans text-[13px] font-medium text-brand-ink/80 hover:text-brand-cyan transition-colors"
-            >
-              Contact
             </Link>
           </nav>
 
@@ -267,35 +304,65 @@ export default function Navbar() {
                 </div>
               </div>
 
-              <div className="py-2 border-b border-brand-light-gray/40">
-                <Link
-                  href="/a-propos"
-                  onClick={() => setOpen(false)}
-                  className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
-                >
-                  Notre histoire
-                </Link>
-                <Link
-                  href="/reseau-commercial"
-                  onClick={() => setOpen(false)}
-                  className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
-                >
-                  Réseau commercial
-                </Link>
-                <Link
-                  href="/carrieres"
-                  onClick={() => setOpen(false)}
-                  className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
-                >
-                  Carrières
-                </Link>
-                <Link
-                  href="/contact"
-                  onClick={() => setOpen(false)}
-                  className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
-                >
-                  Contact
-                </Link>
+            {/* 03. Services (Mobile) */}
+            <div className="border-b border-brand-light-gray/40 py-1">
+              <button
+                onClick={() => setMobileServicesOpen(!mobileServicesOpen)}
+                className="w-full flex items-center justify-between px-4 py-2 font-display text-sm text-brand-blue uppercase tracking-wider cursor-pointer"
+              >
+                <span>03. Les Services SIPPEC</span>
+                <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${mobileServicesOpen ? 'rotate-180 text-brand-cyan' : ''}`} />
+              </button>
+              
+              <AnimatePresence>
+                {mobileServicesOpen && (
+                  <motion.div
+                    initial={{ height: 0, opacity: 0 }}
+                    animate={{ height: 'auto', opacity: 1 }}
+                    exit={{ height: 0, opacity: 0 }}
+                    className="pl-6 space-y-2 pb-2 overflow-hidden"
+                  >
+                    <Link 
+                      href="/garanties" 
+                      onClick={() => { setOpen(false); setMobileServicesOpen(false); }}
+                      className="block px-4 py-1.5 font-sans text-[12px] text-brand-steel hover:text-brand-cyan"
+                    >
+                      Les garanties Sippec
+                    </Link>
+                    <Link 
+                      href="/academie" 
+                      onClick={() => { setOpen(false); setMobileServicesOpen(false); }}
+                      className="block px-4 py-1.5 font-sans text-[12px] text-brand-steel hover:text-brand-cyan"
+                    >
+                      Sippec Académie
+                    </Link>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+
+            <div className="py-2 border-b border-brand-light-gray/40">
+              <Link
+                href="/a-propos"
+                onClick={() => setOpen(false)}
+                className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
+              >
+                Notre histoire
+              </Link>
+              <Link
+                href="/reseau-commercial"
+                onClick={() => setOpen(false)}
+                className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
+              >
+                Réseau commercial
+              </Link>
+              <Link
+                href="/carrieres"
+                onClick={() => setOpen(false)}
+                className="block px-4 py-2 font-sans text-[14px] font-medium text-brand-ink hover:text-brand-cyan"
+              >
+                Carrières
+              </Link>
               </div>
 
               <div className="pt-4 px-4">

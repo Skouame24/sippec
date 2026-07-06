@@ -1,12 +1,38 @@
 'use client'
 
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 import { Share2, Play, Phone, Mail, MapPin, ArrowUpRight } from 'lucide-react'
 
 export default function Footer() {
+  const pathname = usePathname()
+  if (pathname === '/') return null
+
   return (
     <footer className="bg-brand-ink text-brand-concrete border-t border-brand-light-gray/20">
-      
+
+      {/* ── Trust Bar — Credibility signals for B2B ──────────────────────── */}
+      <div className="bg-brand-dark-navy border-b border-white/10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+          <div className="flex flex-wrap items-center justify-center md:justify-between gap-x-8 gap-y-2">
+            {[
+              { icon: '🏆', label: 'ISO 9001:2015', sub: 'Qualité industrielle certifiée' },
+              { icon: '✅', label: 'CODINORM', sub: 'Normes ivoiriennes' },
+              { icon: '📦', label: '50 000 m² de stock', sub: 'Plateforme logistique Yopougon' },
+              { icon: '🌍', label: 'Export UEMOA', sub: '9 pays d\'Afrique de l\'Ouest' },
+            ].map(item => (
+              <div key={item.label} className="flex items-center gap-2.5">
+                <span className="text-base">{item.icon}</span>
+                <div>
+                  <span className="font-condensed text-[11px] font-black tracking-widest text-white uppercase block leading-none">{item.label}</span>
+                  <span className="font-sans text-[9px] text-white/45 block">{item.sub}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
       {/* Industrial CTA Band - Solid Dark Navy Background */}
       <div className="bg-brand-navy border-b border-white/15 relative overflow-hidden">
         {/* Decorative blueprint line */}

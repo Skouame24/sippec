@@ -180,3 +180,28 @@ body {
 .icon-draw.in-view line {
   animation: draw-path 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
+
+/* ── Accessibility: Respect reduced-motion preference ──────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Mobile: Disable cursor-dependent interactions on touch ────────────── */
+@media (hover: none) {
+  /* Magnetic buttons — no magnetic pull on touch */
+  [data-magnetic] {
+    transform: none !important;
+  }
+  /* TiltCard — disable 3D tilt on touch devices */
+  [data-tilt] {
+    transform: none !important;
+    perspective: none !important;
+  }
+}

@@ -144,7 +144,7 @@ export default function AcademiePage() {
     {
       title: "OPÉRATION GOUASSOU",
       date: "MARS 2020",
-      image: "/slide-gouassou hero 2.jpg",
+      image: "/slide-gouassou-hero-2.jpg",
       desc: "Formation technique pratique et dotation d'équipements pour nos artisans.",
       country: "ci"
     },

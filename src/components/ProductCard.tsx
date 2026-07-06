@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { useRef, useState } from 'react'
+import SafeImage from '@/components/SafeImage'
 
 interface Produit {
   id: string
@@ -69,15 +70,11 @@ export default function ProductCard({ produit, variant = 'default' }: ProductCar
 
       {/* Image & Badges */}
       <div className="relative h-56 overflow-hidden bg-brand-light-gray">
-        <img
+        <SafeImage
           src={produit.image}
           alt={produit.nom}
           className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-[1.03]"
-          onError={(e) => {
-            const target = e.target as HTMLImageElement
-            target.style.display = 'none'
-            target.parentElement!.classList.add(`bg-gradient-to-br`, ...categoryColor.split(' '))
-          }}
+          fallbackClass={`bg-gradient-to-br ${categoryColor}`}
         />
         {/* Subtle overlay */}
         <div className="absolute inset-0 bg-brand-dark-navy/5 pointer-events-none" />

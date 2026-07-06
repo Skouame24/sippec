@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
 import ScrollProgress from "@/components/ScrollProgress";
 import PageTransition from "@/components/PageTransition";
+import Preloader from "@/components/Preloader";
 
 const bebasNeue = Bebas_Neue({
   weight: "400",
@@ -64,6 +65,7 @@ export default function RootLayout({
   return (
     <html lang="fr" className="h-full">
       <body className={`${dmSans.variable} ${bebasNeue.variable} ${barlowCondensed.variable} min-h-full flex flex-col antialiased bg-brand-concrete font-sans text-brand-ink`}>
+        <Preloader />
         <SmoothScroll>
           <ScrollProgress />
           <Navbar />

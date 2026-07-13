@@ -171,7 +171,7 @@ export default function CarrieresPage() {
               CARRIÈRE INDUSTRIELLE
             </motion.span>
             
-            <h1 className="font-display text-6xl sm:text-7xl md:text-8xl lg:text-9xl leading-[0.9] text-brand-ink uppercase tracking-tighter mb-8 overflow-hidden">
+            <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[0.9] text-brand-ink uppercase tracking-tighter mb-8 overflow-hidden">
               <motion.span 
                 initial={{ opacity: 0, y: 60 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -184,7 +184,7 @@ export default function CarrieresPage() {
                 initial={{ opacity: 0, y: 60 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-                className="block text-brand-blue font-normal text-outline"
+                className="block text-brand-blue font-normal"
               >
                 REJOIGNEZ NOTRE TEAM !
               </motion.span>
@@ -210,7 +210,7 @@ export default function CarrieresPage() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-3">
               IMMERSION DIRECTE // USINE
             </span>
-            <h2 className="font-display text-4xl sm:text-5xl text-white uppercase tracking-wider leading-none">
+            <h2 className="font-display text-xl sm:text-3xl text-white uppercase tracking-wider leading-none">
               Bienvenue dans l’univers de SIPPEC
             </h2>
           </div>
@@ -271,7 +271,7 @@ export default function CarrieresPage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                 NOTRE ADN DE TRAVAIL
               </span>
-              <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl text-brand-ink uppercase tracking-wide leading-none mb-6">
+              <h2 className="font-display text-xl sm:text-3xl lg:text-4xl text-brand-ink uppercase tracking-wide leading-none mb-6">
                 L’engagement autour <br />
                 <span className="text-brand-blue">d'une ambition commune</span>
               </h2>
@@ -311,7 +311,7 @@ export default function CarrieresPage() {
                 <div className="absolute top-0 right-0 w-8 h-8 border-t border-r border-brand-light-gray/40 group-hover:border-brand-cyan transition-colors" />
                 
                 <div>
-                  <span className="font-display text-4xl text-outline mb-4 block">{`0${idx + 1}`}</span>
+                  <span className="font-display text-xl text-outline mb-4 block">{`0${idx + 1}`}</span>
                   <h3 className="font-display text-xl text-brand-ink uppercase tracking-wide mb-3">
                     {prof.title}
                   </h3>
@@ -342,7 +342,7 @@ export default function CarrieresPage() {
           <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
             OPPORTUNITÉS IMMÉDIATES
           </span>
-          <h2 className="font-display text-5xl sm:text-6xl text-brand-ink uppercase tracking-wide mb-6">
+          <h2 className="font-display text-3xl sm:text-4xl text-brand-ink uppercase tracking-wide mb-6">
             Nos Offres en cours
           </h2>
           <p className="font-sans text-brand-steel text-sm sm:text-base leading-relaxed max-w-xl mx-auto mb-10">
@@ -371,7 +371,7 @@ export default function CarrieresPage() {
               <span className="font-condensed text-[10px] tracking-widest text-brand-steel block uppercase mb-1">
                 B2B HUMAN RESOURCES SHEET
               </span>
-              <h2 className="font-display text-3xl sm:text-4xl text-brand-ink uppercase tracking-wide leading-none">
+              <h2 className="font-display text-xl sm:text-xl text-brand-ink uppercase tracking-wide leading-none">
                 FORMULAIRE DE CANDIDATURE
               </h2>
             </div>
@@ -381,7 +381,7 @@ export default function CarrieresPage() {
                 <div className="w-16 h-16 border border-brand-cyan bg-brand-cyan/5 flex items-center justify-center mx-auto mb-6">
                   <CheckCircle className="w-8 h-8 text-brand-cyan" />
                 </div>
-                <h3 className="font-display text-2xl text-brand-ink uppercase mb-2">Dossier Transmis !</h3>
+                <h3 className="font-display text-xl text-brand-ink uppercase mb-2">Dossier Transmis !</h3>
                 <p className="font-sans text-brand-steel text-sm leading-relaxed mb-8">
                   Votre candidature a bien été enregistrée. Notre département des Ressources Humaines examinera votre profil sous 7 jours.
                 </p>

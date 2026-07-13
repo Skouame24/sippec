@@ -55,7 +55,7 @@ export default function IntroPage() {
           <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-3">
             DIVISION PEINTURE
           </span>
-          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl text-white uppercase leading-none mb-4">
+          <h2 className="font-display text-xl sm:text-3xl md:text-4xl text-white uppercase leading-none mb-4">
             Peintures Royal,<br />Champion & Graffiato
           </h2>
           <p className="font-sans text-white/70 text-xs sm:text-sm leading-relaxed mb-8 max-w-sm">
@@ -103,7 +103,7 @@ export default function IntroPage() {
           <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
             DIVISION PLASTURGIE
           </span>
-          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl text-white uppercase leading-none mb-4">
+          <h2 className="font-display text-xl sm:text-3xl md:text-4xl text-white uppercase leading-none mb-4">
             Tubes PVC / PE &<br />Cuves de Stockage
           </h2>
           <p className="font-sans text-white/70 text-xs sm:text-sm leading-relaxed mb-8 max-w-sm">

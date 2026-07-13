@@ -100,7 +100,7 @@ export default function ProductCard({ produit, variant = 'default' }: ProductCar
           <p className="font-condensed text-[10px] text-brand-steel font-bold uppercase tracking-widest mb-1.5">
             {produit.type}
           </p>
-          <h3 className="font-display text-2xl text-brand-ink tracking-wide uppercase group-hover:text-brand-cyan transition-colors">
+          <h3 className="font-display text-xl text-brand-ink tracking-wide uppercase group-hover:text-brand-cyan transition-colors">
             {produit.nom}
           </h3>
           <p className="font-sans text-brand-steel text-xs leading-relaxed mt-2.5 line-clamp-2">

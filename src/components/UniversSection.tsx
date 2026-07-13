@@ -66,7 +66,7 @@ export default function UniversSection() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
               UNITÉS DE FABRICATION
             </span>
-            <h2 className="font-display text-5xl sm:text-6xl md:text-7xl tracking-wide uppercase leading-none">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl tracking-wide uppercase leading-none">
               DEUX EXPERTISES <br />
               <span className="text-outline-white">POUR UN MÊME COEUR DE VILLE</span>
             </h2>
@@ -109,7 +109,7 @@ export default function UniversSection() {
               <span className="font-condensed text-[10px] font-bold tracking-widest text-brand-cyan uppercase block mb-2 animate-pulse">
                 DONNER UNE ÂME À VOS MURS
               </span>
-              <h3 className="font-display text-3.5xl md:text-5xl tracking-wide text-brand-concrete mb-6 uppercase">
+              <h3 className="font-display text-3.5xl md:text-3xl tracking-wide text-brand-concrete mb-6 uppercase">
                 PEINTURE & NUANCES DU PAYS
               </h3>
               <p className="font-sans text-brand-concrete/75 text-sm leading-relaxed mb-8">
@@ -191,7 +191,7 @@ export default function UniversSection() {
               <span className="font-condensed text-[10px] font-bold tracking-widest text-brand-cyan uppercase block mb-2 animate-pulse">
                 AMENER LA VIE ET L'EAU PURE
               </span>
-              <h3 className="font-display text-3.5xl md:text-5xl tracking-wide text-brand-concrete mb-6 uppercase">
+              <h3 className="font-display text-3.5xl md:text-3xl tracking-wide text-brand-concrete mb-6 uppercase">
                 PLASTURGIE & HYDRAULIQUE
               </h3>
               <p className="font-sans text-brand-concrete/75 text-sm leading-relaxed mb-8">

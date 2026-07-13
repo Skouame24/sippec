@@ -94,7 +94,7 @@ export default function AcademiePage() {
           <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-2">
             SERVICES PROFESSIONNELS
           </span>
-          <h1 className="font-display text-5xl sm:text-6xl md:text-7xl text-white uppercase leading-none">
+          <h1 className="font-display text-3xl sm:text-4xl md:text-5xl text-white uppercase leading-none">
             SIPPEC ACADÉMIE
           </h1>
           <p className="font-sans text-white/80 text-xs sm:text-sm mt-3 max-w-xl">
@@ -134,7 +134,7 @@ export default function AcademiePage() {
                 <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-1">
                   PREMIER CENTRE DE FORMATION
                 </span>
-                <h2 className="font-display text-4xl uppercase text-brand-ink leading-tight">
+                <h2 className="font-display text-xl uppercase text-brand-ink leading-tight">
                   1ER CENTRE DE FORMATION EN CÔTE D'IVOIRE
                 </h2>
               </ScrollReveal>
@@ -180,7 +180,7 @@ export default function AcademiePage() {
                 <span className="font-condensed text-[10px] font-bold text-brand-cyan tracking-widest block uppercase mb-1">
                   INSCRIPTION IMMÉDIATE
                 </span>
-                <h3 className="font-display text-2xl sm:text-3xl uppercase">
+                <h3 className="font-display text-xl sm:text-xl uppercase">
                   INSCRIVEZ-VOUS GRATUITEMENT EN APPELANT LE :
                 </h3>
               </div>
@@ -234,7 +234,7 @@ export default function AcademiePage() {
                 <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-1">
                   EXTENSION DU CENTRE TECHNIQUE
                 </span>
-                <h2 className="font-display text-4xl uppercase text-brand-ink leading-tight">
+                <h2 className="font-display text-xl uppercase text-brand-ink leading-tight">
                   L'AVENTURE CONTINUE AU BURKINA FASO !
                 </h2>
               </ScrollReveal>
@@ -259,7 +259,7 @@ export default function AcademiePage() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-2">
               TÉMOIGNAGES PROFESSIONNELS
             </span>
-            <h2 className="font-display text-4xl uppercase text-brand-ink mb-12">
+            <h2 className="font-display text-xl uppercase text-brand-ink mb-12">
               CE QUE PENSENT LES BURKINABÉS
             </h2>
           </ScrollReveal>
@@ -288,7 +288,7 @@ export default function AcademiePage() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-2">
               REVUE EN IMAGES
             </span>
-            <h2 className="font-display text-4xl sm:text-5xl uppercase text-brand-ink mb-8">
+            <h2 className="font-display text-xl sm:text-3xl uppercase text-brand-ink mb-8">
               LES MOMENTS FORTS DE LA SIPPEC ACADÉMIE
             </h2>
           </ScrollReveal>
@@ -359,7 +359,7 @@ export default function AcademiePage() {
                 <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-1">
                   REJOIGNEZ LE RÉSEAU
                 </span>
-                <h2 className="font-display text-4xl uppercase text-brand-ink">
+                <h2 className="font-display text-xl uppercase text-brand-ink">
                   INSCRIVEZ-VOUS GRATUITEMENT DÈS AUJOURD'HUI
                 </h2>
                 <p className="font-sans text-brand-steel text-sm leading-relaxed mb-4">
@@ -472,8 +472,8 @@ export default function AcademiePage() {
                       animate={{ opacity: 1, scale: 1 }}
                       className="py-12 text-center space-y-4"
                     >
-                      <span className="text-5xl">🎉</span>
-                      <h3 className="font-display text-2xl text-brand-ink uppercase">DEMANDE REÇUE !</h3>
+                      <span className="text-3xl">🎉</span>
+                      <h3 className="font-display text-xl text-brand-ink uppercase">DEMANDE REÇUE !</h3>
                       <p className="font-sans text-brand-steel text-xs max-w-sm mx-auto leading-relaxed">
                         Votre demande d'inscription a bien été transmise à notre service de formation. Un conseiller technique vous contactera par téléphone sous 48 heures pour finaliser votre dossier.
                       </p>

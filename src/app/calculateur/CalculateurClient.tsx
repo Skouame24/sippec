@@ -287,9 +287,9 @@ export default function CalculateurPage() {
           <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
             ASSISTANCE TECHNIQUE CHANTIER // CALCULATEUR
           </span>
-          <h1 className="font-display text-5xl sm:text-6xl tracking-wide uppercase leading-none text-brand-ink mb-4">
+          <h1 className="font-display text-3xl sm:text-4xl tracking-wide uppercase leading-none text-brand-ink mb-4">
             CALCULATEUR DE <br />
-            <span className="text-brand-blue font-normal text-outline">BESOINS MATIÈRES</span>
+            <span className="text-brand-blue font-normal">BESOINS MATIÈRES</span>
           </h1>
           <p className="font-sans text-brand-steel text-sm sm:text-base leading-relaxed max-w-xl border-l-2 border-brand-cyan pl-6">
             Déterminez précisément la quantité de peinture nécessaire pour vos pièces afin de commander le nombre exact de pots et d'éviter le gaspillage.
@@ -305,7 +305,7 @@ export default function CalculateurPage() {
               <span className="font-condensed text-[10px] font-black tracking-widest text-brand-steel block uppercase mb-1">
                 ÉTAPE 1 // SÉLECTION DU MATÉRIAU
               </span>
-              <h2 className="font-display text-2xl sm:text-3xl text-brand-ink uppercase tracking-wide">
+              <h2 className="font-display text-xl sm:text-xl text-brand-ink uppercase tracking-wide">
                 1- Choisir votre base
               </h2>
             </div>
@@ -617,7 +617,7 @@ export default function CalculateurPage() {
                           Surface approximative de votre pièce
                         </p>
                         <div className="flex items-baseline gap-2">
-                          <span className="font-display text-5xl text-brand-cyan">
+                          <span className="font-display text-3xl text-brand-cyan">
                             {surfaceNette.toFixed(2)}
                           </span>
                           <span className="font-condensed text-xl font-bold text-brand-concrete">mètre²</span>

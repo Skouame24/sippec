@@ -80,7 +80,7 @@ export default async function ProductPage({ params }: Props) {
                 {produit.type}
               </span>
             </div>
-            <h1 className="text-4xl md:text-5xl font-black text-gray-900 mt-3 mb-4">
+            <h1 className="text-xl md:text-3xl font-black text-gray-900 mt-3 mb-4">
               {produit.nom}
             </h1>
             <p className="text-gray-600 text-lg leading-relaxed mb-8">
@@ -136,7 +136,7 @@ export default async function ProductPage({ params }: Props) {
 
         {/* Applications */}
         <div className="bg-white rounded-3xl p-8 mb-8 border border-gray-100">
-          <h2 className="text-2xl font-black text-gray-900 mb-6">Applications</h2>
+          <h2 className="text-xl font-black text-gray-900 mb-6">Applications</h2>
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3">
             {produit.applications.map((app: string) => (
               <div key={app} className="flex items-center gap-3 bg-gray-50 rounded-xl p-3">
@@ -150,7 +150,7 @@ export default async function ProductPage({ params }: Props) {
         {/* Couleurs */}
         {produit.couleurs && (
           <div className="bg-white rounded-3xl p-8 mb-12 border border-gray-100">
-            <h2 className="text-2xl font-black text-gray-900 mb-6">Teintes & Couleurs disponibles</h2>
+            <h2 className="text-xl font-black text-gray-900 mb-6">Teintes & Couleurs disponibles</h2>
             <div className="flex flex-wrap gap-2">
               {produit.couleurs.map((c: string) => (
                 <span key={c} className="bg-gray-50 border border-gray-200 px-4 py-2 rounded-xl text-sm font-medium text-gray-700">
@@ -164,7 +164,7 @@ export default async function ProductPage({ params }: Props) {
         {/* Related */}
         {related.length > 0 && (
           <div>
-            <h2 className="text-2xl font-black text-gray-900 mb-6">Produits similaires</h2>
+            <h2 className="text-xl font-black text-gray-900 mb-6">Produits similaires</h2>
             <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
               {related.map((p: any) => (
                 <Link key={p.id} href={`/catalogue/${p.slug}`}

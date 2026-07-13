@@ -154,9 +154,9 @@ export default function GarantiesPage() {
           <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3 animate-pulse">
             QUALITÉ INDUSTRIELLE // CERTIFICATIONS
           </span>
-          <h1 className="font-display text-5xl sm:text-6xl md:text-7xl tracking-wide uppercase leading-none text-brand-ink mb-6">
+          <h1 className="font-display text-3xl sm:text-4xl md:text-5xl tracking-wide uppercase leading-none text-brand-ink mb-6">
             NOS ENGAGEMENTS & <br />
-            <span className="text-brand-blue font-normal text-outline">GARANTIES QUALITÉ</span>
+            <span className="text-brand-blue font-normal">GARANTIES QUALITÉ</span>
           </h1>
           <p className="font-sans text-brand-steel text-sm sm:text-base leading-relaxed max-w-2xl border-l-2 border-brand-cyan pl-6">
             Découvrez comment la SIPPEC définit les normes d'excellence industrielle à travers ses piliers de durabilité, de qualité rigoureuse et d'innovation technologique continue.
@@ -174,7 +174,7 @@ export default function GarantiesPage() {
               <span className="font-condensed text-[10px] font-black tracking-widest text-brand-cyan block uppercase">
                 R&D // RECHERCHE & DÉVELOPPEMENT
               </span>
-              <h2 className="font-display text-4xl sm:text-5xl text-brand-ink uppercase tracking-wide leading-[0.95]">
+              <h2 className="font-display text-xl sm:text-3xl text-brand-ink uppercase tracking-wide leading-[0.95]">
                 UNE TECHNOLOGIE <br />
                 <span className="text-brand-blue">D'AVANT-GARDE</span>
               </h2>
@@ -196,7 +196,7 @@ export default function GarantiesPage() {
                   <FlaskConical className="w-5 h-5" />
                 </div>
                 <div>
-                  <span className="font-display text-2xl text-brand-ink block leading-none">20 000 TONNES / AN</span>
+                  <span className="font-display text-xl text-brand-ink block leading-none">20 000 TONNES / AN</span>
                   <span className="font-condensed text-[9px] text-brand-steel uppercase tracking-widest font-bold">Capacité annuelle de transformation</span>
                 </div>
               </div>
@@ -238,7 +238,7 @@ export default function GarantiesPage() {
             <span className="font-condensed text-[10px] font-black tracking-widest text-brand-cyan block uppercase mb-2">
               NOS TROIS ENGAGEMENTS FONDAMENTAUX
             </span>
-            <h2 className="font-display text-4xl sm:text-5xl text-brand-ink uppercase tracking-wide">
+            <h2 className="font-display text-xl sm:text-3xl text-brand-ink uppercase tracking-wide">
               LES ENGAGEMENTS QUALITÉ
             </h2>
             <p className="font-sans text-brand-steel text-xs max-w-md mx-auto mt-2">
@@ -340,7 +340,7 @@ export default function GarantiesPage() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
               UNITÉ DE PRODUCTION // FORMULATION
             </span>
-            <h2 className="font-display text-4xl sm:text-5xl md:text-6xl tracking-wide uppercase text-white leading-none">
+            <h2 className="font-display text-xl sm:text-3xl md:text-4xl tracking-wide uppercase text-white leading-none">
               DÉCOUVREZ LA BUSINESS UNIT PEINTURE
             </h2>
             <div className="w-16 h-[2px] bg-brand-cyan mx-auto mt-6 mb-4" />

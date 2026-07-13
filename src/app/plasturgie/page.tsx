@@ -75,7 +75,7 @@ export default function PlasturgiePage() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
               DIVISION PLASTURGIE & HYDRAULIQUE
             </span>
-            <h1 className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-white uppercase leading-none mb-6">
+            <h1 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-white uppercase leading-none mb-6">
               TUBES PVC / PE &<br />CUVES ROTO
             </h1>
             <p className="font-sans text-white/80 text-sm sm:text-base leading-relaxed mb-8 max-w-lg">
@@ -109,7 +109,7 @@ export default function PlasturgiePage() {
                 <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                   TRANSFORMATION DU PLASTIQUE
                 </span>
-                <h2 className="font-display text-4xl sm:text-5xl uppercase tracking-tight text-brand-ink mb-6">
+                <h2 className="font-display text-xl sm:text-3xl uppercase tracking-tight text-brand-ink mb-6">
                   LA SÉCURITÉ DE VOS <span className="text-brand-blue">RÉSEAUX & LIQUIDES.</span>
                 </h2>
               </ScrollReveal>
@@ -206,7 +206,7 @@ export default function PlasturgiePage() {
                 <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-1">
                   AIDE AU CHOIX DE RÉSERVOIRS
                 </span>
-                <h3 className="font-display text-4xl uppercase text-brand-ink mb-4">
+                <h3 className="font-display text-xl uppercase text-brand-ink mb-4">
                   COMPAREZ LES CAPACITÉS
                 </h3>
                 <p className="font-sans text-brand-steel text-sm leading-relaxed mb-8">
@@ -267,7 +267,7 @@ export default function PlasturgiePage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                 UNITÉS D'INJECTION & D'EXTRUSION
               </span>
-              <h2 className="font-display text-4xl sm:text-5xl uppercase text-brand-ink">
+              <h2 className="font-display text-xl sm:text-3xl uppercase text-brand-ink">
                 NOS SOLUTIONS PLASTURGIE
               </h2>
             </ScrollReveal>
@@ -317,7 +317,7 @@ export default function PlasturgiePage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                 NOTRE SÉLECTION DE COMPOSANTS
               </span>
-              <h2 className="font-display text-4xl sm:text-5xl uppercase text-brand-ink">
+              <h2 className="font-display text-xl sm:text-3xl uppercase text-brand-ink">
                 PRODUITS PHARES
               </h2>
             </ScrollReveal>
@@ -352,7 +352,7 @@ export default function PlasturgiePage() {
                 <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                   ASSURANCE ET CERTIFICATIONS
                 </span>
-                <h2 className="font-display text-5xl sm:text-6xl tracking-wide uppercase leading-none mb-6">
+                <h2 className="font-display text-3xl sm:text-4xl tracking-wide uppercase leading-none mb-6">
                   LA CONFIANCE DES <br />
                   <span className="text-transparent" style={{ WebkitTextStroke: '1px rgba(255,255,255,0.2)' }}>PARTENAIRES</span>
                 </h2>
@@ -403,7 +403,7 @@ export default function PlasturgiePage() {
                 <span className="font-condensed text-[10px] font-bold text-white/80 tracking-widest block uppercase mb-1">
                   DOCUMENTATION TECHNIQUE
                 </span>
-                <h2 className="font-display text-3xl sm:text-4xl uppercase mb-3">
+                <h2 className="font-display text-xl sm:text-xl uppercase mb-3">
                   TÉLÉCHARGEZ NOS BROCHURES TECHNIQUES
                 </h2>
                 <p className="font-sans text-white/95 text-xs sm:text-sm leading-relaxed">

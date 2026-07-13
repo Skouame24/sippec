@@ -45,7 +45,7 @@ export default function Footer() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-1">
                 CONTACT DIVISION PRO
               </span>
-              <h3 className="font-display text-3xl md:text-4xl tracking-wider text-white uppercase leading-none mb-3">
+              <h3 className="font-display text-xl md:text-xl tracking-wider text-white uppercase leading-none mb-3">
                 UN PROJET INDUSTRIEL OU DE BÂTIMENT ?
               </h3>
               <p className="font-sans text-brand-concrete/70 text-xs sm:text-sm">

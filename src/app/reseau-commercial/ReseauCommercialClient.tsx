@@ -69,7 +69,7 @@ function PartnerCard({
               {badge}
             </span>
             
-            <h3 className="font-display text-3xl text-brand-ink uppercase tracking-wide mb-5">
+            <h3 className="font-display text-xl text-brand-ink uppercase tracking-wide mb-5">
               {title}
             </h3>
             
@@ -142,7 +142,7 @@ export default function ReseauCommercialPage() {
               CANAUX LOGISTIQUES & EXPORTS
             </motion.span>
             
-            <h1 className="font-display text-6xl sm:text-7xl md:text-8xl lg:text-9xl leading-[0.9] text-brand-ink uppercase tracking-tighter mb-8 overflow-hidden">
+            <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[0.9] text-brand-ink uppercase tracking-tighter mb-8 overflow-hidden">
               <motion.span 
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -155,7 +155,7 @@ export default function ReseauCommercialPage() {
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-                className="block text-brand-blue font-normal text-outline"
+                className="block text-brand-blue font-normal"
               >
                 DEVELOPPEMENT EXPORT.
               </motion.span>
@@ -253,7 +253,7 @@ export default function ReseauCommercialPage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                 TERRITOIRES & EXPORTS
               </span>
-              <h2 className="font-display text-5xl sm:text-6xl md:text-7xl text-brand-ink uppercase tracking-wide leading-[0.95]">
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-brand-ink uppercase tracking-wide leading-[0.95]">
                 PRÉSENCE EN CÔTE D'IVOIRE <br />
                 <span className="text-brand-blue">& EN AFRIQUE</span>
               </h2>
@@ -294,10 +294,10 @@ export default function ReseauCommercialPage() {
                   <div className="absolute top-0 bottom-0 left-0 w-[4px] bg-brand-cyan" />
                   
                   <div className="flex items-baseline gap-2 mb-2">
-                    <span className="font-display text-5xl sm:text-6xl text-brand-blue leading-none">
+                    <span className="font-display text-3xl sm:text-4xl text-brand-blue leading-none">
                       {st.value}
                     </span>
-                    <span className="font-display text-4xl text-brand-cyan leading-none">{st.suffix}</span>
+                    <span className="font-display text-xl text-brand-cyan leading-none">{st.suffix}</span>
                   </div>
                   
                   <span className="font-condensed text-[11px] text-brand-ink uppercase tracking-widest font-black block mb-2 leading-tight">
@@ -362,7 +362,7 @@ export default function ReseauCommercialPage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="font-display text-5xl sm:text-6xl text-brand-ink uppercase tracking-wide leading-tight mb-8"
+              className="font-display text-3xl sm:text-4xl text-brand-ink uppercase tracking-wide leading-tight mb-8"
             >
               NOS PROGRAMMES DE PARTENARIAT
             </motion.h2>
@@ -402,7 +402,7 @@ export default function ReseauCommercialPage() {
                       </span>
                     </div>
                     
-                    <h3 className="font-display text-3xl text-brand-ink uppercase tracking-wide mb-4">
+                    <h3 className="font-display text-xl text-brand-ink uppercase tracking-wide mb-4">
                       Lancement de Dossier de Partenariat
                     </h3>
                     
@@ -466,7 +466,7 @@ export default function ReseauCommercialPage() {
                       </span>
                     </div>
                     
-                    <h3 className="font-display text-3xl text-brand-ink uppercase tracking-wide mb-4">
+                    <h3 className="font-display text-xl text-brand-ink uppercase tracking-wide mb-4">
                       Échanges & Distribution Export
                     </h3>
                     
@@ -583,7 +583,7 @@ export default function ReseauCommercialPage() {
                   <span className="font-condensed text-[10px] font-bold text-brand-cyan tracking-widest block uppercase mb-1">
                     Logistique Nationale
                   </span>
-                  <h3 className="font-display text-2xl uppercase text-brand-blue mb-4 border-b border-brand-light-gray pb-2">
+                  <h3 className="font-display text-xl uppercase text-brand-blue mb-4 border-b border-brand-light-gray pb-2">
                     NOTRE RÉSEAU COMMERCIAL
                   </h3>
                   <p className="font-sans text-xs text-brand-steel leading-relaxed mb-6">

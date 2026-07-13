@@ -59,10 +59,10 @@ export default function AProposPage() {
               </span>
             </div>
 
-            <h1 className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-[0.9] uppercase tracking-tight text-brand-ink mb-6">
+            <h1 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[0.9] uppercase tracking-tight text-brand-ink mb-6">
               LA QUALITÉ <br />
               <span className="text-brand-blue">EST NOTRE</span> <br />
-              <span className="text-outline">PRIORITÉ.</span>
+              <span className="text-brand-blue">PRIORITÉ.</span>
             </h1>
 
             <p className="font-sans text-brand-steel text-sm sm:text-base leading-relaxed max-w-lg mt-4 border-l-2 border-brand-cyan pl-6">
@@ -121,7 +121,7 @@ export default function AProposPage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                 ORIGINES & RAISON D'ÊTRE
               </span>
-              <h2 className="font-display text-5xl sm:text-6xl md:text-7xl tracking-wide uppercase leading-[0.95] text-brand-ink mb-10">
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl tracking-wide uppercase leading-[0.95] text-brand-ink mb-10">
                 L'AMBITION D'UN <br />
                 <span className="text-brand-blue">DEVELOPPEMENT SANS FAILLE</span>
               </h2>
@@ -320,7 +320,7 @@ export default function AProposPage() {
                 <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                   ADMINISTRATION GÉNÉRALE
                 </span>
-                <h3 className="font-display text-4xl sm:text-5xl text-white uppercase tracking-wider leading-none mb-2">
+                <h3 className="font-display text-xl sm:text-3xl text-white uppercase tracking-wider leading-none mb-2">
                   LE MOT DE <br />
                   <span className="text-outline-white">L'EXÉCUTIF</span>
                 </h3>
@@ -365,7 +365,7 @@ export default function AProposPage() {
                 
                 {/* Cinematic editorial layout quote block */}
                 <div className="border-l-2 border-brand-cyan pl-6 my-8 py-1.5">
-                  <p className="font-display text-2xl sm:text-3xl text-white tracking-wide uppercase leading-tight">
+                  <p className="font-display text-xl sm:text-xl text-white tracking-wide uppercase leading-tight">
                     « SIPPEC a doublé ses capacités et déploie un programme d’implantation de nouveaux métiers pour le second œuvre du BTP. »
                   </p>
                 </div>
@@ -406,7 +406,7 @@ export default function AProposPage() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
               REPÈRES TEMPORELS
             </span>
-            <h2 className="font-display text-5xl sm:text-6xl md:text-7xl tracking-wide uppercase text-brand-ink">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl tracking-wide uppercase text-brand-ink">
               DATES CLÉS DU JALON
             </h2>
             <p className="font-sans text-brand-steel text-sm max-w-xl mx-auto mt-2">
@@ -472,7 +472,7 @@ export default function AProposPage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                 INDICATEURS DE PERFORMANCE
               </span>
-              <h2 className="font-display text-5xl sm:text-6xl tracking-wide uppercase leading-[0.95] text-brand-ink mb-6">
+              <h2 className="font-display text-3xl sm:text-4xl tracking-wide uppercase leading-[0.95] text-brand-ink mb-6">
                 RÉSULTATS ET <br />
                 <span className="text-brand-blue">CHIFFRES CLÉS</span>
               </h2>
@@ -492,7 +492,7 @@ export default function AProposPage() {
                   <div key={i} className="border border-brand-light-gray bg-white p-6 relative">
                     {/* Tiny blueprint vertical bar */}
                     <div className="absolute top-0 bottom-0 left-0 w-[3px] bg-brand-blue" />
-                    <span className="font-display text-3xl text-brand-ink block leading-none mb-1">{stat.value}</span>
+                    <span className="font-display text-xl text-brand-ink block leading-none mb-1">{stat.value}</span>
                     <span className="font-condensed text-[9px] text-brand-steel uppercase tracking-widest font-black block">
                       {stat.label}
                     </span>
@@ -541,7 +541,7 @@ export default function AProposPage() {
                 {/* Fallback graphical layout */}
                 <div className="flex flex-col items-center justify-center p-12 border border-white/5 bg-white/5 text-center">
                   <Award className="w-16 h-16 text-brand-cyan mb-4 animate-pulse shadow-[0_0_15px_rgba(0,168,230,0.3)]" />
-                  <span className="font-display text-2xl text-white tracking-wider uppercase mb-1">PRODUIT CERTIFIÉ</span>
+                  <span className="font-display text-xl text-white tracking-wider uppercase mb-1">PRODUIT CERTIFIÉ</span>
                   <span className="font-condensed text-[9px] text-brand-steel uppercase tracking-widest font-black">
                     DIRECTION ASSURANCE QUALITÉ
                   </span>
@@ -559,7 +559,7 @@ export default function AProposPage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                 MANAGEMENT DE LA QUALITÉ & CONFORMITÉ
               </span>
-              <h2 className="font-display text-5xl sm:text-6xl tracking-wide uppercase leading-[0.95] text-white mb-8">
+              <h2 className="font-display text-3xl sm:text-4xl tracking-wide uppercase leading-[0.95] text-white mb-8">
                 LA PRIORITÉ QUALITÉ <br />
                 <span className="text-outline-white">PASSE PAR LA CERTIFICATION</span>
               </h2>
@@ -617,7 +617,7 @@ export default function AProposPage() {
           <span className="font-condensed text-[11px] font-black tracking-widest text-white uppercase block mb-3">
             LETTRE D'ACTUALITÉS DE LA SIPPEC
           </span>
-          <h2 className="font-display text-4xl sm:text-5xl md:text-6xl tracking-wide uppercase leading-[0.95] mb-6 text-white">
+          <h2 className="font-display text-xl sm:text-3xl md:text-4xl tracking-wide uppercase leading-[0.95] mb-6 text-white">
             RECEVEZ NOS ACTUALITÉS INDUSTRIELLES
           </h2>
           <p className="font-sans text-white/80 text-sm max-w-xl mx-auto mb-10">

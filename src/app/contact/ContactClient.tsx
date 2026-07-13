@@ -157,7 +157,7 @@ export default function ContactPage() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
               ANNUAIRE INTERNE
             </span>
-            <h2 className="font-display text-4xl sm:text-5xl tracking-wide uppercase text-brand-ink">
+            <h2 className="font-display text-xl sm:text-3xl tracking-wide uppercase text-brand-ink">
               DÉPARTEMENTS À VOTRE ÉCOUTE
             </h2>
             <p className="font-sans text-brand-steel text-xs uppercase tracking-wider mt-2">
@@ -174,7 +174,7 @@ export default function ContactPage() {
                 <div className="absolute top-0 right-0 w-8 h-8 border-t border-r border-brand-light-gray/60 group-hover:border-brand-cyan transition-colors" />
                 
                 <div>
-                  <span className="font-display text-3xl text-outline mb-4 block">{`0${idx + 1}`}</span>
+                  <span className="font-display text-xl text-outline mb-4 block">{`0${idx + 1}`}</span>
                   <h3 className="font-display text-lg text-brand-ink uppercase tracking-wide mb-3">{srv.name}</h3>
                   <p className="font-sans text-brand-steel text-xs leading-relaxed">{srv.desc}</p>
                 </div>
@@ -210,7 +210,7 @@ export default function ContactPage() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
               UNITÉ COMMERCIALE & DISTRIBUTIONS
             </span>
-            <h2 className="font-display text-4xl sm:text-5xl tracking-wide uppercase text-brand-ink">
+            <h2 className="font-display text-xl sm:text-3xl tracking-wide uppercase text-brand-ink">
               RÉSEAUX & OPPORTUNITÉS COMMERCIALES
             </h2>
             <p className="font-sans text-brand-steel text-xs uppercase tracking-wider mt-2">
@@ -267,7 +267,7 @@ export default function ContactPage() {
               <span className="font-condensed text-[10px] tracking-widest text-brand-steel block uppercase mb-1">
                 B2B TRANSMISSION SHEET
               </span>
-              <h2 className="font-display text-3xl sm:text-4xl text-brand-ink uppercase tracking-wide leading-none">
+              <h2 className="font-display text-xl sm:text-xl text-brand-ink uppercase tracking-wide leading-none">
                 FORMULAIRE DE LIAISON TECHNIQUE
               </h2>
             </div>
@@ -277,7 +277,7 @@ export default function ContactPage() {
                 <div className="w-16 h-16 border border-brand-cyan bg-brand-cyan/5 flex items-center justify-center mx-auto mb-6">
                   <CheckCircle className="w-8 h-8 text-brand-cyan" />
                 </div>
-                <h3 className="font-display text-2xl text-brand-ink uppercase mb-2">Message Transmis !</h3>
+                <h3 className="font-display text-xl text-brand-ink uppercase mb-2">Message Transmis !</h3>
                 <p className="font-sans text-brand-steel text-sm leading-relaxed mb-8">
                   Votre fiche de contact a été enregistrée dans notre base de données. Un chargé d'affaires prendra contact avec votre bureau d'études.
                 </p>
@@ -446,7 +446,7 @@ export default function ContactPage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
                 LOCALISATION TECHNIQUE
               </span>
-              <h3 className="font-display text-4xl sm:text-5xl text-white uppercase tracking-wider leading-none mb-6">
+              <h3 className="font-display text-xl sm:text-3xl text-white uppercase tracking-wider leading-none mb-6">
                 SIÈGE SOCIAL <br />
                 <span className="text-outline-white">& USINES</span>
               </h3>
@@ -531,7 +531,7 @@ export default function ContactPage() {
                   <span className="font-condensed text-[10px] font-bold text-brand-cyan tracking-widest block uppercase mb-1">
                     Logistique Nationale
                   </span>
-                  <h3 className="font-display text-2xl uppercase text-brand-blue mb-4 border-b border-brand-light-gray pb-2">
+                  <h3 className="font-display text-xl uppercase text-brand-blue mb-4 border-b border-brand-light-gray pb-2">
                     NOTRE RÉSEAU COMMERCIAL
                   </h3>
                   <p className="font-sans text-xs text-brand-steel leading-relaxed mb-6">
@@ -573,7 +573,7 @@ export default function ContactPage() {
                   <span className="font-condensed text-[10px] font-bold text-brand-cyan tracking-widest block uppercase mb-1">
                     Candidature Réseau
                   </span>
-                  <h3 className="font-display text-2xl uppercase text-brand-blue mb-4 border-b border-brand-light-gray pb-2">
+                  <h3 className="font-display text-xl uppercase text-brand-blue mb-4 border-b border-brand-light-gray pb-2">
                     DEVENIR DISTRIBUTEUR AGRÉÉ
                   </h3>
                   <p className="font-sans text-xs text-brand-steel leading-relaxed mb-6">
@@ -614,7 +614,7 @@ export default function ContactPage() {
                   <span className="font-condensed text-[10px] font-bold text-brand-cyan tracking-widest block uppercase mb-1">
                     Exportation Afrique de l'Ouest
                   </span>
-                  <h3 className="font-display text-2xl uppercase text-brand-blue mb-4 border-b border-brand-light-gray pb-2">
+                  <h3 className="font-display text-xl uppercase text-brand-blue mb-4 border-b border-brand-light-gray pb-2">
                     OPPORTUNITÉS INTERNATIONALES
                   </h3>
                   <p className="font-sans text-xs text-brand-steel leading-relaxed mb-6">

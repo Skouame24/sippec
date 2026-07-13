@@ -219,7 +219,7 @@ export default function CataloguePage() {
           <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-3">
             PORTAIL TECHNIQUE UNIFIÉ
           </span>
-          <h1 className="font-display text-5xl sm:text-6xl md:text-7xl tracking-wide uppercase leading-none text-brand-ink mb-4">
+          <h1 className="font-display text-3xl sm:text-4xl md:text-5xl tracking-wide uppercase leading-none text-brand-ink mb-4">
             MATÉRIAUX & <br />
             <span className="text-brand-blue">SOLUTIONS DU BTP</span>
           </h1>
@@ -238,7 +238,7 @@ export default function CataloguePage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-2">
                 ORIENTATION DES RÉSULTATS PAR CONFIGURATION
               </span>
-              <h2 className="font-display text-3xl sm:text-4xl text-brand-ink uppercase tracking-wide leading-none">
+              <h2 className="font-display text-xl sm:text-xl text-brand-ink uppercase tracking-wide leading-none">
                 NOS SOLUTIONS TECHNIQUES
               </h2>
             </div>
@@ -358,7 +358,7 @@ export default function CataloguePage() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-cyan uppercase block mb-2">
               LISTE DES PRODUITS DISPONIBLES
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl text-brand-ink uppercase tracking-wide">
+            <h2 className="font-display text-xl sm:text-xl text-brand-ink uppercase tracking-wide">
               LE CATALOGUE PRODUITS
             </h2>
           </div>
@@ -457,7 +457,7 @@ export default function CataloguePage() {
           ) : (
             <div className="text-center py-24 bg-white border border-brand-light-gray max-w-lg mx-auto p-8 shadow-sm">
               <HelpCircle className="w-12 h-12 text-brand-steel mx-auto mb-4 animate-pulse" />
-              <h3 className="font-display text-2xl text-brand-ink uppercase mb-2">AUCUN MATÉRIAU TROUVÉ</h3>
+              <h3 className="font-display text-xl text-brand-ink uppercase mb-2">AUCUN MATÉRIAU TROUVÉ</h3>
               <p className="font-sans text-brand-steel text-xs leading-relaxed mb-6">
                 Aucun produit ne correspond à ces filtres de recherche. Veuillez modifier vos filtres.
               </p>

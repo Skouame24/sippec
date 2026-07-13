@@ -77,7 +77,7 @@ export default function SimulateurPage() {
             STUDIO DE CONCEPTION NUMÉRIQUE
           </span>
           
-          <h1 className="font-display text-5xl sm:text-6xl md:text-7xl leading-[0.95] text-brand-ink uppercase tracking-tight mb-4">
+          <h1 className="font-display text-3xl sm:text-4xl md:text-5xl leading-[0.95] text-brand-ink uppercase tracking-tight mb-4">
             SIMULATEUR DE <span className="text-brand-orange">TEINTES</span>
           </h1>
           
@@ -462,7 +462,7 @@ export default function SimulateurPage() {
       <section className="py-20 bg-brand-concrete border-t border-brand-light-gray relative">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
           <HelpCircle className="w-8 h-8 text-brand-cyan mx-auto mb-4" />
-          <h3 className="font-display text-2xl uppercase tracking-wide text-brand-ink mb-4">
+          <h3 className="font-display text-xl uppercase tracking-wide text-brand-ink mb-4">
             Comment fonctionne le simulateur ?
           </h3>
           <p className="font-sans text-brand-steel text-sm leading-relaxed max-w-2xl mx-auto">

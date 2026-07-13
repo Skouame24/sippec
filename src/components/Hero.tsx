@@ -93,7 +93,7 @@ function DivisionPanel({
 
         {/* Title */}
         <motion.h2
-          className="font-display text-4xl md:text-5xl lg:text-6xl text-white uppercase leading-none mb-4 tracking-tight"
+          className="font-display text-xl md:text-3xl lg:text-4xl text-white uppercase leading-none mb-4 tracking-tight"
           animate={{
             opacity: isOtherActive ? 0.4 : 1,
             y: isActive ? -4 : 0,
@@ -236,7 +236,7 @@ export default function Hero() {
               { value: 9, suffix: ' Pays', label: 'Export UEMOA' },
             ].map((s, i) => (
               <div key={i} className="flex flex-col items-center justify-center py-5 px-4">
-                <div className="font-display text-2xl md:text-3xl text-white leading-none flex items-baseline">
+                <div className="font-display text-xl md:text-xl text-white leading-none flex items-baseline">
                   <AnimatedCounter target={s.value} />
                   <span className="text-brand-cyan ml-0.5 text-lg">{s.suffix}</span>
                 </div>

@@ -82,7 +82,7 @@ export default function PeinturesPage() {
             <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-3">
               DIVISION PEINTURE & CHIMIE
             </span>
-            <h1 className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-white uppercase leading-none mb-6">
+            <h1 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-white uppercase leading-none mb-6">
               {slides[activeSlide].title}
             </h1>
             <p className="font-sans text-white/80 text-sm sm:text-base leading-relaxed mb-8 max-w-lg">
@@ -127,7 +127,7 @@ export default function PeinturesPage() {
                 <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-3">
                   L'EXCELLENCE CHIMIQUE
                 </span>
-                <h2 className="font-display text-4xl sm:text-5xl uppercase tracking-tight text-brand-ink mb-6">
+                <h2 className="font-display text-xl sm:text-3xl uppercase tracking-tight text-brand-ink mb-6">
                   LE PARTENAIRE DES <span className="text-brand-orange">GRANDS CHANTIERS.</span>
                 </h2>
               </ScrollReveal>
@@ -176,7 +176,7 @@ export default function PeinturesPage() {
                 <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-1">
                   STUDIO HARMONIE INTERACTIF
                 </span>
-                <h3 className="font-display text-4xl uppercase text-brand-ink mb-4">
+                <h3 className="font-display text-xl uppercase text-brand-ink mb-4">
                   ESSAYEZ NOS COULEURS EN UN CLIC
                 </h3>
                 <p className="font-sans text-brand-steel text-sm leading-relaxed mb-8">
@@ -284,7 +284,7 @@ export default function PeinturesPage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-3">
                 UNITÉS D'APPLICATIONS
               </span>
-              <h2 className="font-display text-4xl sm:text-5xl uppercase text-brand-ink">
+              <h2 className="font-display text-xl sm:text-3xl uppercase text-brand-ink">
                 NOS SOLUTIONS PEINTURE
               </h2>
             </ScrollReveal>
@@ -334,7 +334,7 @@ export default function PeinturesPage() {
               <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-3">
                 NOTRE CATALOGUE
               </span>
-              <h2 className="font-display text-4xl sm:text-5xl uppercase text-brand-ink">
+              <h2 className="font-display text-xl sm:text-3xl uppercase text-brand-ink">
                 PRODUITS PHARES
               </h2>
             </ScrollReveal>
@@ -369,7 +369,7 @@ export default function PeinturesPage() {
                 <span className="font-condensed text-[11px] font-black tracking-widest text-brand-orange uppercase block mb-3">
                   LES GAGES DE QUALITÉ
                 </span>
-                <h2 className="font-display text-5xl sm:text-6xl tracking-wide uppercase leading-none mb-6">
+                <h2 className="font-display text-3xl sm:text-4xl tracking-wide uppercase leading-none mb-6">
                   PLUS DE 15 ANS <br />
                   <span className="text-transparent" style={{ WebkitTextStroke: '1px rgba(255,255,255,0.2)' }}>D'ENGAGEMENT</span>
                 </h2>
@@ -420,7 +420,7 @@ export default function PeinturesPage() {
                 <span className="font-condensed text-[10px] font-bold text-white/80 tracking-widest block uppercase mb-1">
                   OUTILS D'ESTIMATION
                 </span>
-                <h2 className="font-display text-3xl sm:text-4xl uppercase mb-3">
+                <h2 className="font-display text-xl sm:text-xl uppercase mb-3">
                   CALCULEZ VOS BESOINS EN PEINTURE
                 </h2>
                 <p className="font-sans text-white/95 text-xs sm:text-sm leading-relaxed">
